@@ -17,8 +17,8 @@ handoffs:
     agent: orchestrator
     prompt: "Chapter 1 - Purposive Action has been reviewed and accepted."
     send: false
-
 user-invocable: false
+reasoning-effort: medium
 ---
 
 <!--
@@ -75,7 +75,7 @@ Revision instructions (if REVISE): <specific corrections>
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-Foundations of economic reasoning: purposive action, scarcity, and subjective value theory. Introduces the methodological individualism underlying macroeconomic analysis.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 

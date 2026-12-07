@@ -17,8 +17,8 @@ handoffs:
     agent: orchestrator
     prompt: "Chapter 10 - Labor has been reviewed and accepted."
     send: false
-
 user-invocable: false
+reasoning-effort: medium
 ---
 
 <!--
@@ -75,7 +75,7 @@ Revision instructions (if REVISE): <specific corrections>
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-Labor market macroeconomics: wages, employment, unemployment, and labor supply/demand dynamics. Covers relationship between labor market and aggregate output.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 

@@ -9,6 +9,7 @@ handoffs:
     prompt: "Navigation query is complete. Here are the structural findings."
     send: false
 user-invocable: false
+reasoning-effort: medium
 ---
 
 <!--
@@ -69,7 +70,7 @@ python -m src.graph .github/agents/ --output .github/agents/references/pipeline-
      canonical v=2 fence; @navigator IS the source of the protocol that
      audit/validation templates' fences reference. -->
 
-<!-- AGENTTEAMS:BEGIN invariant_core v=2 -->
+<!-- AGENTTEAMS:BEGIN invariant_core v=3 -->
 ## Invariant Core
 
 > ⛔ **Do not modify or omit.**
