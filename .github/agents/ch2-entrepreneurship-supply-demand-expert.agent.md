@@ -17,8 +17,8 @@ handoffs:
     agent: orchestrator
     prompt: "Chapter 2 - Entrepreneurship and Supply and Demand has been reviewed and accepted."
     send: false
-
 user-invocable: false
+reasoning-effort: medium
 ---
 
 <!--
@@ -75,7 +75,7 @@ Revision instructions (if REVISE): <specific corrections>
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-Entrepreneurship as the driving force of markets. Covers supply and demand dynamics, price signals, and the role of profit and loss in coordinating economic activity.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 

@@ -17,8 +17,8 @@ handoffs:
     agent: orchestrator
     prompt: "Chapter 3 - The Elements of Macroeconomics has been reviewed and accepted."
     send: false
-
 user-invocable: false
+reasoning-effort: medium
 ---
 
 <!--
@@ -75,7 +75,7 @@ Revision instructions (if REVISE): <specific corrections>
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-Core macroeconomic aggregates: GDP, price levels, employment, and the circular flow. Introduces national income accounting and data homework using real macroeconomic datasets.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 

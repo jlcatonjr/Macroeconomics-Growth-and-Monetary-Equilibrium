@@ -17,8 +17,8 @@ handoffs:
     agent: orchestrator
     prompt: "Chapter 8 - Money and Credit - The Loanable Funds Market has been reviewed and accepted."
     send: false
-
 user-invocable: false
+reasoning-effort: medium
 ---
 
 <!--
@@ -75,7 +75,7 @@ Revision instructions (if REVISE): <specific corrections>
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-The loanable funds market: saving, investment, interest rates, and credit. Covers financial intermediation and the role of credit in monetary economies.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 

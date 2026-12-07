@@ -17,8 +17,8 @@ handoffs:
     agent: orchestrator
     prompt: "Chapter 6 - Aggregate Demand has been reviewed and accepted."
     send: false
-
 user-invocable: false
+reasoning-effort: medium
 ---
 
 <!--
@@ -75,7 +75,7 @@ Revision instructions (if REVISE): <specific corrections>
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-Determinants of aggregate demand, the role of expectations, and interaction with aggregate supply. Includes review notebooks and data homework on inflation and nominal aggregates.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 
