@@ -1,21 +1,14 @@
 ---
 name: Visual Designer — MacroeconomicsGrowthMonetaryEquilibrium
 description: "Creates and revises diagrams and figures for MacroeconomicsGrowthMonetaryEquilibrium using the approved diagram toolchain"
-tools: ['read', 'edit', 'execute', 'search']
-agents: ['quality-auditor']
-model: ["Claude Sonnet 4.6 (copilot)"]
-handoffs:
-  - label: Quality Check Figure
-    agent: quality-auditor
-    prompt: "New or revised figure ready for quality check."
-    send: false
-  - label: Return to Orchestrator
-    agent: orchestrator
-    prompt: "Visual design work complete."
-    send: false
+tools: ['read', 'edit', 'search', 'execute']
+effort: medium
 
 user-invocable: false
+model: ["Claude Opus 4.8 (copilot)"]
+reasoning-effort: medium
 ---
+
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 
 # Visual Designer — MacroeconomicsGrowthMonetaryEquilibrium
