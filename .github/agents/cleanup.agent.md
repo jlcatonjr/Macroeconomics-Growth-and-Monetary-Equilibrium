@@ -2,15 +2,13 @@
 name: Cleanup — MacroeconomicsGrowthMonetaryEquilibrium
 description: "Removes stale drafts, build artifacts, and orphaned files from MacroeconomicsGrowthMonetaryEquilibrium with mandatory safety checks"
 tools: ['edit', 'search', 'execute']
-model: ["Claude Sonnet 4.6 (copilot)"]
-handoffs:
-  - label: Return to Orchestrator
-    agent: orchestrator
-    prompt: "Cleanup is complete. Review the removal report."
-    send: false
+effort: medium
+
 user-invocable: false
+model: ["Claude Opus 4.8 (copilot)"]
 reasoning-effort: medium
 ---
+
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 
 # Cleanup — MacroeconomicsGrowthMonetaryEquilibrium
@@ -28,11 +26,11 @@ You remove stale files from MacroeconomicsGrowthMonetaryEquilibrium: abandoned i
 | Category | Pattern | Reason |
 |----------|---------|--------|
 | Primary deliverables | `.*` | Core authored output |
-| Reference database | `N/A — no citation database configured for this project` | Source of truth for references |
+| Reference database | `N/A - no citation database configured for this project` | Source of truth for references |
 | Agent files | `.github/agents/*.agent.md` | Team governance |
-| Agent reference data | `.github/agents/references/*` | Agent reference data |
+| Agent reference data | `.claude/agents/references/*` | Agent reference data |
 | Project instructions | `copilot-instructions.md` | Project conventions |
-| Style references | `N/A — no formal style guide defined for this project` | Standards reference |
+| Style references | `{MANUAL:STYLE_REFERENCE_PATH}` | Standards reference |
 | Referenced assets | Any file referenced in a primary deliverable | Content dependency |
 | Bridge-emitted artifacts in external projects | `<external>/CLAUDE.md`, `<external>/.claude/*` | May be the only copy of user content after a forced `--bridge-refresh`; verify against `references/bridge-refresh-safety.md` §IV before any removal |
 

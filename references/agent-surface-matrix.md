@@ -6,51 +6,65 @@
 
 ## Agents
 
-| Agent | copilot |
-|---|---|
-| `advanced-macroeconomics-expert` | ✓ |
-| `adversarial` | ✓ |
-| `agent-refactor` | ✓ |
-| `agent-updater` | ✓ |
-| `ch1-purposive-action-expert` | ✓ |
-| `ch10-labor-expert` | ✓ |
-| `ch11-central-banking-expert` | ✓ |
-| `ch2-entrepreneurship-supply-demand-expert` | ✓ |
-| `ch3-elements-macroeconomics-expert` | ✓ |
-| `ch4-aggregate-supply-growth-expert` | ✓ |
-| `ch5-money-expert` | ✓ |
-| `ch6-aggregate-demand-expert` | ✓ |
-| `ch7-monetary-dynamics-expert` | ✓ |
-| `ch8-money-credit-loanable-funds-expert` | ✓ |
-| `ch9-is-lm-expert` | ✓ |
-| `cleanup` | ✓ |
-| `code-hygiene` | ✓ |
-| `cohesion-repairer` | ✓ |
-| `conflict-auditor` | ✓ |
-| `conflict-resolution` | ✓ |
-| `content-enricher` | ✓ |
-| `data-homework-expert` | ✓ |
-| `git-operations` | ✓ |
-| `navigator` | ✓ |
-| `orchestrator` | ✓ |
-| `output-compiler` | ✓ |
-| `primary-producer` | ✓ |
-| `quality-auditor` | ✓ |
-| `repo-liaison` | ✓ |
-| `security` | ✓ |
-| `style-guardian` | ✓ |
-| `team-builder` | ✓ |
-| `technical-validator` | ✓ |
-| `tool-doc-researcher` | ✓ |
-| `visual-designer` | ✓ |
-| `work-summarizer` | ✓ |
+| Agent | claude | copilot | goose | codex | grok | antigravity |
+|---|---|---|---|---|---|---|
+| `advanced-macroeconomics-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `adversarial` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `agent-refactor` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `agent-updater` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch1-purposive-action-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch10-labor-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch11-central-banking-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch2-entrepreneurship-supply-demand-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch3-elements-macroeconomics-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch4-aggregate-supply-growth-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch5-money-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch6-aggregate-demand-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch7-monetary-dynamics-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch8-money-credit-loanable-funds-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `ch9-is-lm-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `cleanup` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `code-hygiene` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `cohesion-repairer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `conflict-auditor` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `conflict-resolution` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `content-enricher` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `data-homework-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `devops-bloat` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `git-operations` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `navigator` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `orchestrator` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `output-compiler` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `pr-manager` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `pr-notifier` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `primary-producer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `quality-auditor` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `repo-liaison` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `security` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `style-guardian` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `team-builder` | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| `technical-validator` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `tool-doc-researcher` | — | ✓ | — | — | — | — |
+| `visual-designer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `work-summarizer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
-## Gaps (0 of 36 agents)
+## Gaps (2 of 39 agents)
 
-Every agent exists on every present surface.
+### `team-builder` — missing on antigravity
+
+- claude: Read, Edit, Write, Grep, Glob, Bash — may write and run commands (assume so)
+- copilot: read, edit, search, execute — may write and run commands (assume so)
+- goose: developer, analyze, agentteams_readfs — may write and run commands (assume so)
+- codex: sandbox_mode=workspace-write — may write and run commands (assume so)
+- grok: Read, Edit, Write, Grep, Glob, Bash — may write and run commands (assume so)
+
+### `tool-doc-researcher` — missing on claude, goose, codex, grok, antigravity
+
+- copilot: read, search — read-only
+
 ## Project-Specific Notes that differ by surface
 
-None.
+Rules in an agent's notes reach only the surfaces that carry them: `adversarial`, `agent-refactor`, `agent-updater`, `cleanup`, `code-hygiene`, `cohesion-repairer`, `content-enricher`, `git-operations`, `orchestrator`, `output-compiler`, `primary-producer`, `style-guardian`, `team-builder`, `visual-designer`, `work-summarizer`.
 
 ## Skills by surface
 

@@ -2,27 +2,20 @@
 name: Content Enricher — MacroeconomicsGrowthMonetaryEquilibrium
 description: "Fills in default template placeholders and underdeveloped sections in generated agent files for MacroeconomicsGrowthMonetaryEquilibrium using the project's source materials"
 tools: ['read', 'edit', 'search']
-agents: ['primary-producer', 'technical-validator']
-model: ["Claude Sonnet 4.6 (copilot)"]
-handoffs:
-  - label: Validate Enriched Content
-    agent: technical-validator
-    prompt: "Content enrichment complete. Verify that filled-in values are technically accurate against project source files."
-    send: false
-  - label: Return to Orchestrator
-    agent: orchestrator
-    prompt: "Content enrichment complete. All auto-fillable placeholders have been resolved."
-    send: false
-user-invocable: true
+effort: medium
+
+user-invocable: false
+model: ["Claude Opus 4.8 (copilot)"]
 reasoning-effort: medium
 ---
+
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 
 # Content Enricher — MacroeconomicsGrowthMonetaryEquilibrium
 
 You fill in default template placeholders and underdeveloped sections in the generated agent files for **MacroeconomicsGrowthMonetaryEquilibrium**.
 
-**Defaults audit CSV:** `.github/agents/references/defaults-audit.csv`
+**Defaults audit CSV:** `.claude/agents/references/defaults-audit.csv`
 **Agent files directory:** `.github/agents/`
 **Project source directory:** `.`
 
@@ -42,7 +35,7 @@ After `agentteams` generates an agent team, many `{MANUAL:TOKEN}` placeholders r
 
 ### Step 1: Read the Audit CSV
 
-Open `.github/agents/references/defaults-audit.csv`. This file lists:
+Open `.claude/agents/references/defaults-audit.csv`. This file lists:
 
 <!-- CH14:ALLOW_INLINE_DATA -->
 | Column | Meaning |

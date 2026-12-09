@@ -1,0 +1,11 @@
+{
+  "artifact_type": "delivery-receipt",
+  "receipt_schema_version": "1.0",
+  "delivered_at": "2026-12-07T13:39:00Z",
+  "project_name": "MacroeconomicsGrowthMonetaryEquilibrium",
+  "framework": "claude",
+  "manifest_fingerprint": "6f4d1d0339f41856",
+  "fingerprint_algo_version": 1,
+  "output_dir": ".claude/agents",
+  "agentteams_version": "1.4.0"
+}

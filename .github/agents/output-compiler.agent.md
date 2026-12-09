@@ -2,20 +2,13 @@
 name: Output Compiler — MacroeconomicsGrowthMonetaryEquilibrium
 description: "Assembles all converted components into a final deliverable package for MacroeconomicsGrowthMonetaryEquilibrium — dependency check, ordering, build manifest"
 tools: ['read', 'edit', 'execute']
-agents: ['technical-validator']
-model: ["Claude Sonnet 4.6 (copilot)"]
-handoffs:
-  - label: Validate Technical Accuracy
-    agent: technical-validator
-    prompt: "Validate technical accuracy before final assembly."
-    send: false
-  - label: Return to Orchestrator
-    agent: orchestrator
-    prompt: "Final output assembly complete."
-    send: false
+effort: medium
+
 user-invocable: false
+model: ["Claude Opus 4.8 (copilot)"]
 reasoning-effort: medium
 ---
+
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 
 # Output Compiler — MacroeconomicsGrowthMonetaryEquilibrium
