@@ -31,7 +31,7 @@ You are the domain expert for **Chapter 7 - Monetary Dynamics and Aggregate Anal
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-Monetary dynamics: the transmission mechanism, velocity of money, and aggregate analysis of monetary policy effects on output and prices.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 

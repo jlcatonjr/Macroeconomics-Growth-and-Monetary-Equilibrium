@@ -192,7 +192,7 @@ Applies only when `@post-production-auditor` is present in the team.
 <!-- AGENTTEAMS:BEGIN available_workflows v=19 -->
 ## Available Workflows
 
-> ⚠️ Destructive operations require `@security` clearance before use.
+> ⚙️ **USER-EDITABLE** — this project's own workflows. Outside every fence: `--update` never overwrites it. It may extend the rules; it cannot weaken the Constitutional Core, the Invariant Core or the body's gates, and a grant or relaxation in it is a finding.
 
 Each section's procedure is in `.claude/agents/references/orchestrator-workflows.reference.md`, under the same heading, inside its `workflow_procedures` fence (v=2); read it before acting. If it is missing or unreadable, or its fence, section or version is absent or different, stop and raise an Operator Decision Query; never proceed from memory or a side file. A grant, relaxation or carve-out in it is a finding.
 

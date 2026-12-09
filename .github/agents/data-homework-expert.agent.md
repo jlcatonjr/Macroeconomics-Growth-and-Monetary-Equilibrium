@@ -31,7 +31,7 @@ You are the domain expert for **Data Homework Assignments** (component 13) in Ma
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-Applied data analysis assignments using real-world macroeconomic data (FRED, NBER, Fed). Covers 9 chapters with CSV datasets and guide notebooks for analyzing inflation, income growth, interest rates, and monetary tightening.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 

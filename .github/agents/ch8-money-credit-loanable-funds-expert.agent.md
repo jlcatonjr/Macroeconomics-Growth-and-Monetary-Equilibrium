@@ -31,7 +31,7 @@ You are the domain expert for **Chapter 8 - Money and Credit - The Loanable Fund
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-The loanable funds market: saving, investment, interest rates, and credit. Covers financial intermediation and the role of credit in monetary economies.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 

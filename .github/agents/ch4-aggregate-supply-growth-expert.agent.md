@@ -31,7 +31,7 @@ You are the domain expert for **Chapter 4 - Aggregate Supply, Technology, and Ec
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-Production functions, technological progress, and long-run economic growth. Covers the Solow model and total factor productivity. Includes data homework with real GDP growth data.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 

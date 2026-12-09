@@ -31,7 +31,7 @@ You are the domain expert for **Chapter 9 - IS-LM** (component 9) in Macroeconom
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-The IS-LM model: goods market equilibrium, money market equilibrium, and their intersection. Interactive visualizations of fiscal and monetary policy shifts.
+{MANUAL:COMPONENT_SPEC}
 
 ## Sections
 
