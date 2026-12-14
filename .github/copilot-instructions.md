@@ -61,7 +61,7 @@ SECTION MANIFEST — copilot-instructions.template.md
 
 **Name:** MacroeconomicsGrowthMonetaryEquilibrium
 **Goal:** Produce an interactive Jupyter notebook textbook for macroeconomics, economic growth, and monetary equilibrium, covering 11 core chapters and graduate-level advanced content with real-world data homework assignments and interactive ipywidgets visualizations.
-**Deliverable type:** HTML
+**Deliverable type:** CSV
 **Output format:** Jupyter notebooks (.ipynb) with interactive widgets
 <!-- AGENTTEAMS:END project_overview -->
 
@@ -73,7 +73,7 @@ SECTION MANIFEST — copilot-instructions.template.md
 | `.` | Primary authored deliverables |
 | `build/` | Compiled/converted output artifacts |
 | `figures/` | Diagrams and figures |
-| `N/A — no citation database configured for this project` | Reference/bibliography database |
+| `N/A - no citation database configured for this project` | Reference/bibliography database |
 | `.github/agents/` | Agent definition files |
 | `.github/agents/references/` | Shared reference data |
 
