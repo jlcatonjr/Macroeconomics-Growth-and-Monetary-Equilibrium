@@ -1,10 +1,10 @@
 {
   "artifact_type": "delivery-receipt",
   "receipt_schema_version": "1.0",
-  "delivered_at": "2026-12-14T11:46:35Z",
+  "delivered_at": "2026-12-14T11:56:27Z",
   "project_name": "MacroeconomicsGrowthMonetaryEquilibrium",
   "framework": "copilot-vscode",
-  "manifest_fingerprint": "3a9642da4ce3f2ee",
+  "manifest_fingerprint": "fc94b1070704acdd",
   "fingerprint_algo_version": 2,
   "output_dir": ".github/agents",
   "agentteams_version": "1.2.2"

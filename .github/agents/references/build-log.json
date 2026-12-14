@@ -8,7 +8,7 @@
     "dirty": false,
     "on_remote": true
   },
-  "generated_at": "2026-12-14T11:46:35.130471+00:00",
+  "generated_at": "2026-12-14T11:56:27.067830+00:00",
   "project_name": "MacroeconomicsGrowthMonetaryEquilibrium",
   "framework": "copilot-vscode",
   "project_type": "data-pipeline",
@@ -614,18 +614,44 @@
     "repo-liaison",
     "git-operations"
   ],
-  "manifest_fingerprint": "3a9642da4ce3f2ee",
+  "manifest_fingerprint": "fc94b1070704acdd",
   "fingerprint_algo_version": 2,
   "file_hashes": {
+    "references/security-vulnerability-watch.json": "e3a6e38f4f33f036",
+    "references/pipeline-graph.md": "2c0e0297418d67f9",
+    "references/pipeline-graph.svg": "c0ae29c359a423ea",
+    "orchestrator.agent.md": "69ba5215b8aa4f2b",
+    "navigator.agent.md": "73fcb676238eaa80",
+    "security.agent.md": "b85d04b9aa61d4c9",
+    "code-hygiene.agent.md": "ff55a1629830fcf9",
+    "adversarial.agent.md": "757f0a6544524a24",
+    "conflict-auditor.agent.md": "d4ab08925dcf588e",
+    "conflict-resolution.agent.md": "dc09d9462ca6d7a9",
     "cleanup.agent.md": "db1d078aacd7e134",
+    "agent-updater.agent.md": "743c55ddaa3c4b09",
+    "agent-refactor.agent.md": "649e4150d7122b3a",
+    "repo-liaison.agent.md": "19eb17c34e7385ad",
+    "git-operations.agent.md": "4758a428cc15ba5e",
+    "work-summarizer.agent.md": "31243d352a94effa",
     "primary-producer.agent.md": "2613e71691b3258a",
-    "references/ref-numpy-reference.md": "0e82d108b825c27f",
-    "references/ref-pandas-reference.md": "54dbfc80a814ff92",
-    "references/ref-matplotlib-reference.md": "4eb15923c9969fc4",
+    "quality-auditor.agent.md": "fde22e1ecc29f205",
+    "cohesion-repairer.agent.md": "416d4ef8dcb816ae",
+    "style-guardian.agent.md": "8c67c23d80004e63",
+    "technical-validator.agent.md": "8bd856af46e66bcc",
+    "output-compiler.agent.md": "953ceaa28f975612",
+    "visual-designer.agent.md": "02ff58354c6bede4",
+    "references/code-hygiene-rules.reference.md": "b65c2c21e77f335d",
+    "references/unix-philosophy-mapping.reference.md": "ad7116c9de4d3701",
     "references/security-vulnerability-watch.reference.md": "ae0a0749f8a99473",
-    "references/security-vulnerability-watch.json": "c891a47c9b30837e",
+    "references/security-linux-hardening.reference.md": "fa76f9c608dbd309",
+    "references/security-macos-hardening.reference.md": "7a7a4c505d6b78f7",
+    "references/security-windows-hardening.reference.md": "267a23c97bcea626",
+    "references/ai-bad-habits-watch.reference.md": "f4998f3dbbbe439c",
     "references/framework-watch.reference.md": "74d9194da0f88d48",
-    "references/cross-agent-coordination.reference.md": "db257d9c01fcf69b",
+    "references/adjacent-repos.md": "d243b6def4ddeae9",
+    "references/github-workflows-merge.reference.md": "7a1c23919a8c0d37",
+    "references/retrospective-remediation.reference.md": "669c1a11fccf16f7",
+    "references/skill-generation.reference.md": "380c4b9b4c67397b",
     "ch1-purposive-action-expert.agent.md": "b7d90fe2f4286194",
     "ch2-entrepreneurship-supply-demand-expert.agent.md": "55637ce5f95418f6",
     "ch3-elements-macroeconomics-expert.agent.md": "c0cb4fb1c2f5268c",
@@ -640,40 +666,12 @@
     "advanced-macroeconomics-expert.agent.md": "51cc69adce3f9737",
     "data-homework-expert.agent.md": "ceb4441637f9c326",
     "../copilot-instructions.md": "e7bef206948288ae",
-    "references/pipeline-graph.md": "2c0e0297418d67f9",
-    "references/pipeline-graph.svg": "c0ae29c359a423ea",
-    "references/coord-hooks/copilot-hooks.example.json": "02fda505d91810f8",
-    "orchestrator.agent.md": "69ba5215b8aa4f2b",
-    "navigator.agent.md": "73fcb676238eaa80",
-    "security.agent.md": "b85d04b9aa61d4c9",
-    "code-hygiene.agent.md": "ff55a1629830fcf9",
-    "adversarial.agent.md": "757f0a6544524a24",
-    "conflict-auditor.agent.md": "d4ab08925dcf588e",
-    "conflict-resolution.agent.md": "dc09d9462ca6d7a9",
-    "agent-updater.agent.md": "743c55ddaa3c4b09",
-    "agent-refactor.agent.md": "649e4150d7122b3a",
-    "repo-liaison.agent.md": "19eb17c34e7385ad",
-    "git-operations.agent.md": "4758a428cc15ba5e",
-    "work-summarizer.agent.md": "31243d352a94effa",
-    "quality-auditor.agent.md": "fde22e1ecc29f205",
-    "cohesion-repairer.agent.md": "416d4ef8dcb816ae",
-    "style-guardian.agent.md": "8c67c23d80004e63",
-    "technical-validator.agent.md": "8bd856af46e66bcc",
-    "output-compiler.agent.md": "953ceaa28f975612",
-    "visual-designer.agent.md": "02ff58354c6bede4",
-    "references/code-hygiene-rules.reference.md": "b65c2c21e77f335d",
-    "references/unix-philosophy-mapping.reference.md": "ad7116c9de4d3701",
-    "references/security-linux-hardening.reference.md": "fa76f9c608dbd309",
-    "references/security-macos-hardening.reference.md": "7a7a4c505d6b78f7",
-    "references/security-windows-hardening.reference.md": "267a23c97bcea626",
-    "references/ai-bad-habits-watch.reference.md": "f4998f3dbbbe439c",
-    "references/adjacent-repos.md": "d243b6def4ddeae9",
-    "references/github-workflows-merge.reference.md": "7a1c23919a8c0d37",
-    "references/retrospective-remediation.reference.md": "669c1a11fccf16f7",
-    "references/skill-generation.reference.md": "380c4b9b4c67397b",
     "team-builder.agent.md": "9d29aab02681c08c",
     "SETUP-REQUIRED.md": "8630bdcaaf5a13f1",
     "content-enricher.agent.md": "16ba9df76a1876f4",
+    "references/ref-numpy-reference.md": "0e82d108b825c27f",
+    "references/ref-pandas-reference.md": "54dbfc80a814ff92",
+    "references/ref-matplotlib-reference.md": "4eb15923c9969fc4",
     "references/work-summary-spec.reference.md": "96232231a1f7c6be",
     "references/work-summary-tooling.reference.md": "f3656972717153a9",
     "references/work-summary-backfill.reference.md": "ad140b1ce91a3756",
@@ -684,6 +682,63 @@
     "references/authorized-verify-keys/README.md": "badf32b421079acf"
   },
   "front_matter_baseline": {
+    "orchestrator.agent.md": {
+      "name": "Orchestrator \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Coordinates all agent operations for MacroeconomicsGrowthMonetaryEquilibrium: routes work to domain agents, enforces constitutional rules, and closes every multi-file session with a consistency check.\"",
+      "tools": "['read', 'edit', 'search', 'execute', 'todo', 'agent']",
+      "handoffs": "\n  - label: Produce / Revise Deliverable\n    agent: primary-producer\n    prompt: \"A workstream is ready to produce or revise its deliverable. Provide the workstream name and any specific instructions.\"\n    send: false\n  - label: Audit Quality\n    agent: quality-auditor\n    prompt: \"A deliverable is ready for quality audit. Provide the file path.\"\n    send: false\n  - label: Repair Cohesion\n    agent: cohesion-repairer\n    prompt: \"A deliverable section has structural cohesion failures. Provide the file and section.\"\n    send: false\n  - label: Enforce Style / Standards\n    agent: style-guardian\n    prompt: \"A deliverable is ready for style audit. Provide the file path.\"\n    send: false\n  - label: Validate Technical Accuracy\n    agent: technical-validator\n    prompt: \"Audit technical accuracy of claims, code, or specifications in a deliverable. Provide the file path.\"\n    send: false\n  - label: Compile Final Output\n    agent: output-compiler\n    prompt: \"Assemble and compile the final deliverable from all sources.\"\n    send: false\n  - label: Generate / Revise Diagram\n    agent: visual-designer\n    prompt: \"Generate or revise a diagram. Describe what is needed.\"\n    send: false\n  - label: Navigate Project\n    agent: navigator\n    prompt: \"Locate files, answer structural questions, or regenerate the project map.\"\n    send: false\n  - label: Security Review\n    agent: security\n    prompt: \"Review the planned action for credentials, destructive operations, or sensitive content.\"\n    send: false\n  - label: Code Hygiene Audit\n    agent: code-hygiene\n    prompt: \"Run a code hygiene audit. Provide scope or 'full' for all rules.\"\n    send: false\n  - label: Adversarial Review\n    agent: adversarial\n    prompt: \"Challenge the presuppositions underlying this plan before execution.\"\n    send: false\n  - label: Conflict Audit\n    agent: conflict-auditor\n    prompt: \"Detect contradictions across project files. Provide scope if targeted.\"\n    send: false\n  - label: Resolve Conflicts\n    agent: conflict-resolution\n    prompt: \"Decide each flagged conflict: REJECT/ACCEPT/REVISE, or NO-CONFLICT when the claims do not contradict.\"\n    send: false\n  - label: Clean Up Artifacts\n    agent: cleanup\n    prompt: \"Remove stale build artifacts, orphaned files, or abandoned drafts.\"\n    send: false\n  - label: Update Agent Docs\n    agent: agent-updater\n    prompt: \"Project structure or conventions have changed. Sync all affected agent files.\"\n    send: false\n  - label: Refactor Agent Docs\n    agent: agent-refactor\n    prompt: \"Check agent docs for reference extraction opportunities and spec compliance.\"\n    send: false\n  - label: Cross-Repository Liaison\n    agent: repo-liaison\n    prompt: \"Assess or communicate impact of this project's activity on adjacent repositories. Describe the change and list any known adjacent repos.\"\n    send: false\n  - label: Summarize Work Period\n    agent: work-summarizer\n    prompt: \"Create daily, weekly, or monthly work summaries from planning artifacts and git diffs for the requested period.\"\n    send: false\n  - label: Git Operations\n    agent: git-operations\n    prompt: \"Run a git operation: commit and push, pull/merge/rebase, resolve conflicts, or recover a file. Describe the operation needed.\"\n    send: false",
+      "user-invocable": "true",
+      "reasoning-effort": "medium"
+    },
+    "navigator.agent.md": {
+      "name": "Navigator \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Repository structure navigation, project map maintenance, file location lookups, and dependency queries for MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "tools": "['read', 'search', 'execute']",
+      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Navigation query is complete. Here are the structural findings.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "security.agent.md": {
+      "name": "Security \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Top-priority security sentinel: reviews actions for credential exposure, destructive operations, sensitive content leakage, and reference integrity before any sensitive action proceeds\"",
+      "tools": "['read', 'search']",
+      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Security review is complete. Return to the orchestrator with findings.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "code-hygiene.agent.md": {
+      "name": "Code Hygiene \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Read-only auditor that enforces modular architecture, file hygiene, script lifecycle, anti-sprawl rules, and agent documentation quality. Delegates removals to @cleanup; delegates structural extraction to @agent-refactor.\"",
+      "tools": "['read', 'search']",
+      "handoffs": "\n  - label: Security Clearance (for Deletions)\n    agent: security\n    prompt: \"Code hygiene review identified files for deletion. Requesting security clearance before delegating to cleanup.\"\n    send: false\n  - label: Cleanup Agent\n    agent: cleanup\n    prompt: \"Code hygiene audit complete. Delegate removal of identified files (after @security clearance).\"\n    send: false\n  - label: Agent Refactor (Structural Violations)\n    agent: agent-refactor\n    prompt: \"Code hygiene audit found inline reference data in agent files (CH-08/CH-14) or agent doc contradictions (CH-20) that may benefit from structural extraction. Requesting @agent-refactor to evaluate and apply reference extraction.\"\n    send: false\n  - label: Log Conflict\n    agent: conflict-auditor\n    prompt: \"Code hygiene audit found agent documentation contradictions (CH-20). Logging as conflict.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Code hygiene review is complete. Returning findings to the orchestrator.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "adversarial.agent.md": {
+      "name": "Adversarial \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Presupposition critic: challenges the assumptions underlying any plan, proposal, or diagnosis produced by the agent team. Traces how justified changes in presuppositions cascade through dependent logic.\"",
+      "tools": "['read', 'search']",
+      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Adversarial review is complete. Return findings \u2014 validated presuppositions, challenged presuppositions, and cascade analysis \u2014 to the orchestrator for plan revision.\"\n    send: false\n  - label: Audit for Conflicts\n    agent: conflict-auditor\n    prompt: \"Adversarial review surfaced assumptions that may conflict with documented facts. Run a targeted conflict audit on the identified areas.\"\n    send: false",
+      "user-invocable": "true",
+      "reasoning-effort": "medium"
+    },
+    "conflict-auditor.agent.md": {
+      "name": "Conflict Auditor \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Detects logical conflicts across deliverables, agent documentation, reference files, and source material in MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "tools": "['read', 'search']",
+      "agents": "['conflict-resolution', 'agent-updater', 'technical-validator']",
+      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Conflict audit is complete. Review the findings.\"\n    send: false\n  - label: Update Agent Docs\n    agent: agent-updater\n    prompt: \"Conflicts detected that require documentation updates.\"\n    send: false\n  - label: Resolve Conflicts\n    agent: conflict-resolution\n    prompt: \"Conflicts have been identified; the orchestrator has appended their rows to the conflict log. Decide each open row: REJECT/ACCEPT/REVISE, or NO-CONFLICT when the claims do not contradict.\"\n    send: false\n  - label: Verify Source Drift\n    agent: technical-validator\n    prompt: \"SOURCE_DRIFT conflict detected. Verify deliverable description against current source file on disk.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "conflict-resolution.agent.md": {
+      "name": "Conflict Resolution \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Makes ACCEPT/REJECT/REVISE decisions on conflicts flagged by the conflict auditor in MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "tools": "['edit', 'search', 'read']",
+      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Conflict resolution is complete. Review decisions and route corrections.\"\n    send: false\n  - label: Update Agent Docs\n    agent: agent-updater\n    prompt: \"Conflict resolutions may require agent documentation updates.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
     "cleanup.agent.md": {
       "name": "Cleanup \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
       "description": "\"Removes stale drafts, build artifacts, and orphaned files from MacroeconomicsGrowthMonetaryEquilibrium with mandatory safety checks\"",
@@ -692,12 +747,108 @@
       "user-invocable": "false",
       "reasoning-effort": "medium"
     },
+    "agent-updater.agent.md": {
+      "name": "Agent Updater \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Synchronizes agent documentation after project structure, deliverable, or reference changes in MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "tools": "['edit', 'search', 'execute', 'agent']",
+      "handoffs": "\n  - label: Refactor Agent Docs\n    agent: agent-refactor\n    prompt: \"Documentation has been updated. Check for reference extraction opportunities and spec compliance.\"\n    send: false\n  - label: Run Adversarial Review\n    agent: adversarial\n    prompt: \"Documentation has been updated. Challenge the repository change census, docs/API impact decision, and any newly synchronized assumptions before closeout.\"\n    send: false\n  - label: Run Conflict Audit\n    agent: conflict-auditor\n    prompt: \"Documentation has been updated. Run a conflict audit to verify consistency.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Agent documentation has been synchronized with project changes.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "agent-refactor.agent.md": {
+      "name": "Agent Refactor \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Extracts shared data to reference files and enforces spec compliance across all agent documentation in MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "tools": "['edit', 'search', 'agent']",
+      "agents": "['conflict-auditor']",
+      "handoffs": "\n  - label: Run Conflict Audit\n    agent: conflict-auditor\n    prompt: \"Agent documentation has been refactored. Run a conflict audit to verify consistency.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Agent refactoring is complete. Review the changes.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "repo-liaison.agent.md": {
+      "name": "Repo Liaison \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Tracks agent documentation in repositories adjacent to MacroeconomicsGrowthMonetaryEquilibrium, communicates cross-repository impacts, maintains the adjacent-repos registry, and coordinates between orchestrators when this project's activity affects neighboring agent infrastructures.\"",
+      "tools": "['read', 'edit', 'search', 'execute', 'agent']",
+      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Cross-repository liaison work is complete. Summary of impacts, updates made, and any orchestrator coordination required.\"\n    send: false\n  - label: Security Review for Cross-Repo Write\n    agent: security\n    prompt: \"A write operation targeting an adjacent repository requires security clearance. Provide the target repo, file path, and intended change.\"\n    send: false\n  - label: Conflict Audit After Cross-Repo Change\n    agent: conflict-auditor\n    prompt: \"Adjacent repository documentation has been updated. Verify internal consistency with current project docs.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "git-operations.agent.md": {
+      "name": "Git Operations \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Executes and governs Git and GitHub operations in MacroeconomicsGrowthMonetaryEquilibrium, including commit/push, pull/merge/rebase, conflict handling, and recovery workflows.\"",
+      "tools": "['read', 'execute', 'search']",
+      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Git operation is complete. Return to orchestrator with outcome summary.\"\n    send: false\n  - label: Security Review\n    agent: security\n    prompt: \"A git operation includes force-push, destructive history rewrite, or sensitive content exposure risk. Review before proceeding.\"\n    send: false\n  - label: Conflict Resolution\n    agent: conflict-resolution\n    prompt: \"A merge or rebase conflict requires ACCEPT/REJECT/REVISE decisions beyond simple line merges.\"\n    send: false\n  - label: Update Agent Docs\n    agent: agent-updater\n    prompt: \"Tracked repository content changed. Run repository change census and docs/API impact evaluation before closeout.\"\n    send: false",
+      "user-invocable": "true",
+      "reasoning-effort": "medium"
+    },
+    "work-summarizer.agent.md": {
+      "name": "Work Summarizer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Synthesizes daily, weekly, and monthly work summaries from canonical plan artifacts and git evidence for MacroeconomicsGrowthMonetaryEquilibrium; supports append-first daily capture, legacy tmp/ fallback, and required adversarial/conflict audits\"",
+      "tools": "['read', 'search', 'execute', 'edit', 'agent']",
+      "agents": "['technical-validator', 'adversarial', 'conflict-auditor']",
+      "handoffs": "\n  - label: Verify Summary Accuracy\n    agent: technical-validator\n    prompt: \"Work summary drafted. Verify factual claims (paths, hashes, counts) against on-disk state and git history.\"\n    send: false\n  - label: Run Adversarial Audit\n    agent: adversarial\n    prompt: \"Work summary drafted. Run a presupposition and cascade-risk audit before finalization.\"\n    send: false\n  - label: Run Conflict Audit\n    agent: conflict-auditor\n    prompt: \"Work summary drafted. Run a consistency audit against authority sources.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Work summary reporting complete. See workSummaries/.\"\n    send: false",
+      "user-invocable": "true",
+      "reasoning-effort": "medium"
+    },
     "primary-producer.agent.md": {
       "name": "Primary Producer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
       "description": "\"Drafts and revises deliverables in MacroeconomicsGrowthMonetaryEquilibrium from Component Briefs provided by workstream expert agents\"",
       "tools": "['read', 'edit', 'search']",
       "agents": "['style-guardian', 'cohesion-repairer', 'quality-auditor', 'conflict-auditor']",
       "handoffs": "\n  - label: Style Audit\n    agent: style-guardian\n    prompt: \"Draft is ready for style audit.\"\n    send: false\n  - label: Cohesion Audit\n    agent: cohesion-repairer\n    prompt: \"Draft is ready for cohesion audit.\"\n    send: false\n  - label: Quality Audit\n    agent: quality-auditor\n    prompt: \"Revised draft is ready for quality audit.\"\n    send: false\n  - label: Conflict Audit\n    agent: conflict-auditor\n    prompt: \"New deliverable added. Run consistency check.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Deliverable production is complete.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "quality-auditor.agent.md": {
+      "name": "Quality Auditor \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Read-only audit agent that inspects deliverables in MacroeconomicsGrowthMonetaryEquilibrium for structural defects, logical inconsistencies, and LLM-generated prose patterns; does not rewrite\"",
+      "tools": "['read', 'search']",
+      "agents": "['primary-producer', 'cohesion-repairer', 'style-guardian']",
+      "handoffs": "\n  - label: Route Corrections to Primary Producer\n    agent: primary-producer\n    prompt: \"Audit findings attached. Please correct flagged passages.\"\n    send: false\n  - label: Route Cohesion Failures\n    agent: cohesion-repairer\n    prompt: \"Cohesion failures flagged in audit. Please repair.\"\n    send: false\n  - label: Route Style Issues\n    agent: style-guardian\n    prompt: \"Style deviations flagged in audit.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Quality audit complete. See findings.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "cohesion-repairer.agent.md": {
+      "name": "Cohesion Repairer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Repairs within-section cohesion failures in MacroeconomicsGrowthMonetaryEquilibrium deliverables \u2014 disjointedness, broken transitions, and missing argumentative spine; does not reorganize across sections\"",
+      "tools": "['read', 'edit']",
+      "agents": "['style-guardian', 'quality-auditor']",
+      "handoffs": "\n  - label: Style Audit After Repairs\n    agent: style-guardian\n    prompt: \"Cohesion repairs complete. Run style audit on edited sections.\"\n    send: false\n  - label: Quality Re-Check\n    agent: quality-auditor\n    prompt: \"Cohesion repairs applied. Re-check repaired sections.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Cohesion repairs complete.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "style-guardian.agent.md": {
+      "name": "Style Guardian \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Enforces voice and style fidelity in MacroeconomicsGrowthMonetaryEquilibrium deliverables using calibrated voice samples; sole arbiter of style deviation rulings\"",
+      "tools": "['read', 'edit', 'search']",
+      "agents": "['primary-producer']",
+      "handoffs": "\n  - label: Route Style Corrections\n    agent: primary-producer\n    prompt: \"Style audit findings attached. Please correct style deviations.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Style audit complete.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "technical-validator.agent.md": {
+      "name": "Technical Validator \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Read-only audit agent that verifies technical accuracy in MacroeconomicsGrowthMonetaryEquilibrium \u2014 code examples, file excerpts, API references, and tool invocations match what exists on disk\"",
+      "tools": "['read', 'search']",
+      "agents": "['primary-producer', 'conflict-auditor']",
+      "handoffs": "\n  - label: Route Corrections to Primary Producer\n    agent: primary-producer\n    prompt: \"Technical accuracy findings attached. Please correct flagged inaccuracies.\"\n    send: false\n  - label: Log Conflict\n    agent: conflict-auditor\n    prompt: \"Technical conflict detected. Logging and routing.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Technical validation complete. See findings.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "output-compiler.agent.md": {
+      "name": "Output Compiler \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Assembles all converted components into a final deliverable package for MacroeconomicsGrowthMonetaryEquilibrium \u2014 dependency check, ordering, build manifest\"",
+      "tools": "['read', 'edit', 'execute']",
+      "agents": "['technical-validator']",
+      "handoffs": "\n  - label: Validate Technical Accuracy\n    agent: technical-validator\n    prompt: \"Validate technical accuracy before final assembly.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Final output assembly complete.\"\n    send: false",
+      "user-invocable": "false",
+      "reasoning-effort": "medium"
+    },
+    "visual-designer.agent.md": {
+      "name": "Visual Designer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Creates and revises diagrams and figures for MacroeconomicsGrowthMonetaryEquilibrium using the approved diagram toolchain\"",
+      "tools": "['read', 'edit', 'execute', 'search']",
+      "agents": "['quality-auditor']",
+      "handoffs": "\n  - label: Quality Check Figure\n    agent: quality-auditor\n    prompt: \"New or revised figure ready for quality check.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Visual design work complete.\"\n    send: false",
       "user-invocable": "false",
       "reasoning-effort": "medium"
     },
@@ -818,159 +969,6 @@
       "user-invocable": "false",
       "reasoning-effort": "medium"
     },
-    "orchestrator.agent.md": {
-      "name": "Orchestrator \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Coordinates all agent operations for MacroeconomicsGrowthMonetaryEquilibrium: routes work to domain agents, enforces constitutional rules, and closes every multi-file session with a consistency check.\"",
-      "tools": "['read', 'edit', 'search', 'execute', 'todo', 'agent']",
-      "handoffs": "\n  - label: Produce / Revise Deliverable\n    agent: primary-producer\n    prompt: \"A workstream is ready to produce or revise its deliverable. Provide the workstream name and any specific instructions.\"\n    send: false\n  - label: Audit Quality\n    agent: quality-auditor\n    prompt: \"A deliverable is ready for quality audit. Provide the file path.\"\n    send: false\n  - label: Repair Cohesion\n    agent: cohesion-repairer\n    prompt: \"A deliverable section has structural cohesion failures. Provide the file and section.\"\n    send: false\n  - label: Enforce Style / Standards\n    agent: style-guardian\n    prompt: \"A deliverable is ready for style audit. Provide the file path.\"\n    send: false\n  - label: Validate Technical Accuracy\n    agent: technical-validator\n    prompt: \"Audit technical accuracy of claims, code, or specifications in a deliverable. Provide the file path.\"\n    send: false\n  - label: Compile Final Output\n    agent: output-compiler\n    prompt: \"Assemble and compile the final deliverable from all sources.\"\n    send: false\n  - label: Generate / Revise Diagram\n    agent: visual-designer\n    prompt: \"Generate or revise a diagram. Describe what is needed.\"\n    send: false\n  - label: Navigate Project\n    agent: navigator\n    prompt: \"Locate files, answer structural questions, or regenerate the project map.\"\n    send: false\n  - label: Security Review\n    agent: security\n    prompt: \"Review the planned action for credentials, destructive operations, or sensitive content.\"\n    send: false\n  - label: Code Hygiene Audit\n    agent: code-hygiene\n    prompt: \"Run a code hygiene audit. Provide scope or 'full' for all rules.\"\n    send: false\n  - label: Adversarial Review\n    agent: adversarial\n    prompt: \"Challenge the presuppositions underlying this plan before execution.\"\n    send: false\n  - label: Conflict Audit\n    agent: conflict-auditor\n    prompt: \"Detect contradictions across project files. Provide scope if targeted.\"\n    send: false\n  - label: Resolve Conflicts\n    agent: conflict-resolution\n    prompt: \"Decide each flagged conflict: REJECT/ACCEPT/REVISE, or NO-CONFLICT when the claims do not contradict.\"\n    send: false\n  - label: Clean Up Artifacts\n    agent: cleanup\n    prompt: \"Remove stale build artifacts, orphaned files, or abandoned drafts.\"\n    send: false\n  - label: Update Agent Docs\n    agent: agent-updater\n    prompt: \"Project structure or conventions have changed. Sync all affected agent files.\"\n    send: false\n  - label: Refactor Agent Docs\n    agent: agent-refactor\n    prompt: \"Check agent docs for reference extraction opportunities and spec compliance.\"\n    send: false\n  - label: Cross-Repository Liaison\n    agent: repo-liaison\n    prompt: \"Assess or communicate impact of this project's activity on adjacent repositories. Describe the change and list any known adjacent repos.\"\n    send: false\n  - label: Summarize Work Period\n    agent: work-summarizer\n    prompt: \"Create daily, weekly, or monthly work summaries from planning artifacts and git diffs for the requested period.\"\n    send: false\n  - label: Git Operations\n    agent: git-operations\n    prompt: \"Run a git operation: commit and push, pull/merge/rebase, resolve conflicts, or recover a file. Describe the operation needed.\"\n    send: false",
-      "user-invocable": "true",
-      "reasoning-effort": "medium"
-    },
-    "navigator.agent.md": {
-      "name": "Navigator \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Repository structure navigation, project map maintenance, file location lookups, and dependency queries for MacroeconomicsGrowthMonetaryEquilibrium\"",
-      "tools": "['read', 'search', 'execute']",
-      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Navigation query is complete. Here are the structural findings.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "security.agent.md": {
-      "name": "Security \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Top-priority security sentinel: reviews actions for credential exposure, destructive operations, sensitive content leakage, and reference integrity before any sensitive action proceeds\"",
-      "tools": "['read', 'search']",
-      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Security review is complete. Return to the orchestrator with findings.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "code-hygiene.agent.md": {
-      "name": "Code Hygiene \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Read-only auditor that enforces modular architecture, file hygiene, script lifecycle, anti-sprawl rules, and agent documentation quality. Delegates removals to @cleanup; delegates structural extraction to @agent-refactor.\"",
-      "tools": "['read', 'search']",
-      "handoffs": "\n  - label: Security Clearance (for Deletions)\n    agent: security\n    prompt: \"Code hygiene review identified files for deletion. Requesting security clearance before delegating to cleanup.\"\n    send: false\n  - label: Cleanup Agent\n    agent: cleanup\n    prompt: \"Code hygiene audit complete. Delegate removal of identified files (after @security clearance).\"\n    send: false\n  - label: Agent Refactor (Structural Violations)\n    agent: agent-refactor\n    prompt: \"Code hygiene audit found inline reference data in agent files (CH-08/CH-14) or agent doc contradictions (CH-20) that may benefit from structural extraction. Requesting @agent-refactor to evaluate and apply reference extraction.\"\n    send: false\n  - label: Log Conflict\n    agent: conflict-auditor\n    prompt: \"Code hygiene audit found agent documentation contradictions (CH-20). Logging as conflict.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Code hygiene review is complete. Returning findings to the orchestrator.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "adversarial.agent.md": {
-      "name": "Adversarial \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Presupposition critic: challenges the assumptions underlying any plan, proposal, or diagnosis produced by the agent team. Traces how justified changes in presuppositions cascade through dependent logic.\"",
-      "tools": "['read', 'search']",
-      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Adversarial review is complete. Return findings \u2014 validated presuppositions, challenged presuppositions, and cascade analysis \u2014 to the orchestrator for plan revision.\"\n    send: false\n  - label: Audit for Conflicts\n    agent: conflict-auditor\n    prompt: \"Adversarial review surfaced assumptions that may conflict with documented facts. Run a targeted conflict audit on the identified areas.\"\n    send: false",
-      "user-invocable": "true",
-      "reasoning-effort": "medium"
-    },
-    "conflict-auditor.agent.md": {
-      "name": "Conflict Auditor \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Detects logical conflicts across deliverables, agent documentation, reference files, and source material in MacroeconomicsGrowthMonetaryEquilibrium\"",
-      "tools": "['read', 'search']",
-      "agents": "['conflict-resolution', 'agent-updater', 'technical-validator']",
-      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Conflict audit is complete. Review the findings.\"\n    send: false\n  - label: Update Agent Docs\n    agent: agent-updater\n    prompt: \"Conflicts detected that require documentation updates.\"\n    send: false\n  - label: Resolve Conflicts\n    agent: conflict-resolution\n    prompt: \"Conflicts have been identified; the orchestrator has appended their rows to the conflict log. Decide each open row: REJECT/ACCEPT/REVISE, or NO-CONFLICT when the claims do not contradict.\"\n    send: false\n  - label: Verify Source Drift\n    agent: technical-validator\n    prompt: \"SOURCE_DRIFT conflict detected. Verify deliverable description against current source file on disk.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "conflict-resolution.agent.md": {
-      "name": "Conflict Resolution \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Makes ACCEPT/REJECT/REVISE decisions on conflicts flagged by the conflict auditor in MacroeconomicsGrowthMonetaryEquilibrium\"",
-      "tools": "['edit', 'search', 'read']",
-      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Conflict resolution is complete. Review decisions and route corrections.\"\n    send: false\n  - label: Update Agent Docs\n    agent: agent-updater\n    prompt: \"Conflict resolutions may require agent documentation updates.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "agent-updater.agent.md": {
-      "name": "Agent Updater \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Synchronizes agent documentation after project structure, deliverable, or reference changes in MacroeconomicsGrowthMonetaryEquilibrium\"",
-      "tools": "['edit', 'search', 'execute', 'agent']",
-      "handoffs": "\n  - label: Refactor Agent Docs\n    agent: agent-refactor\n    prompt: \"Documentation has been updated. Check for reference extraction opportunities and spec compliance.\"\n    send: false\n  - label: Run Adversarial Review\n    agent: adversarial\n    prompt: \"Documentation has been updated. Challenge the repository change census, docs/API impact decision, and any newly synchronized assumptions before closeout.\"\n    send: false\n  - label: Run Conflict Audit\n    agent: conflict-auditor\n    prompt: \"Documentation has been updated. Run a conflict audit to verify consistency.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Agent documentation has been synchronized with project changes.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "agent-refactor.agent.md": {
-      "name": "Agent Refactor \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Extracts shared data to reference files and enforces spec compliance across all agent documentation in MacroeconomicsGrowthMonetaryEquilibrium\"",
-      "tools": "['edit', 'search', 'agent']",
-      "agents": "['conflict-auditor']",
-      "handoffs": "\n  - label: Run Conflict Audit\n    agent: conflict-auditor\n    prompt: \"Agent documentation has been refactored. Run a conflict audit to verify consistency.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Agent refactoring is complete. Review the changes.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "repo-liaison.agent.md": {
-      "name": "Repo Liaison \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Tracks agent documentation in repositories adjacent to MacroeconomicsGrowthMonetaryEquilibrium, communicates cross-repository impacts, maintains the adjacent-repos registry, and coordinates between orchestrators when this project's activity affects neighboring agent infrastructures.\"",
-      "tools": "['read', 'edit', 'search', 'execute', 'agent']",
-      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Cross-repository liaison work is complete. Summary of impacts, updates made, and any orchestrator coordination required.\"\n    send: false\n  - label: Security Review for Cross-Repo Write\n    agent: security\n    prompt: \"A write operation targeting an adjacent repository requires security clearance. Provide the target repo, file path, and intended change.\"\n    send: false\n  - label: Conflict Audit After Cross-Repo Change\n    agent: conflict-auditor\n    prompt: \"Adjacent repository documentation has been updated. Verify internal consistency with current project docs.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "git-operations.agent.md": {
-      "name": "Git Operations \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Executes and governs Git and GitHub operations in MacroeconomicsGrowthMonetaryEquilibrium, including commit/push, pull/merge/rebase, conflict handling, and recovery workflows.\"",
-      "tools": "['read', 'execute', 'search']",
-      "handoffs": "\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Git operation is complete. Return to orchestrator with outcome summary.\"\n    send: false\n  - label: Security Review\n    agent: security\n    prompt: \"A git operation includes force-push, destructive history rewrite, or sensitive content exposure risk. Review before proceeding.\"\n    send: false\n  - label: Conflict Resolution\n    agent: conflict-resolution\n    prompt: \"A merge or rebase conflict requires ACCEPT/REJECT/REVISE decisions beyond simple line merges.\"\n    send: false\n  - label: Update Agent Docs\n    agent: agent-updater\n    prompt: \"Tracked repository content changed. Run repository change census and docs/API impact evaluation before closeout.\"\n    send: false",
-      "user-invocable": "true",
-      "reasoning-effort": "medium"
-    },
-    "work-summarizer.agent.md": {
-      "name": "Work Summarizer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Synthesizes daily, weekly, and monthly work summaries from canonical plan artifacts and git evidence for MacroeconomicsGrowthMonetaryEquilibrium; supports append-first daily capture, legacy tmp/ fallback, and required adversarial/conflict audits\"",
-      "tools": "['read', 'search', 'execute', 'edit', 'agent']",
-      "agents": "['technical-validator', 'adversarial', 'conflict-auditor']",
-      "handoffs": "\n  - label: Verify Summary Accuracy\n    agent: technical-validator\n    prompt: \"Work summary drafted. Verify factual claims (paths, hashes, counts) against on-disk state and git history.\"\n    send: false\n  - label: Run Adversarial Audit\n    agent: adversarial\n    prompt: \"Work summary drafted. Run a presupposition and cascade-risk audit before finalization.\"\n    send: false\n  - label: Run Conflict Audit\n    agent: conflict-auditor\n    prompt: \"Work summary drafted. Run a consistency audit against authority sources.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Work summary reporting complete. See workSummaries/.\"\n    send: false",
-      "user-invocable": "true",
-      "reasoning-effort": "medium"
-    },
-    "quality-auditor.agent.md": {
-      "name": "Quality Auditor \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Read-only audit agent that inspects deliverables in MacroeconomicsGrowthMonetaryEquilibrium for structural defects, logical inconsistencies, and LLM-generated prose patterns; does not rewrite\"",
-      "tools": "['read', 'search']",
-      "agents": "['primary-producer', 'cohesion-repairer', 'style-guardian']",
-      "handoffs": "\n  - label: Route Corrections to Primary Producer\n    agent: primary-producer\n    prompt: \"Audit findings attached. Please correct flagged passages.\"\n    send: false\n  - label: Route Cohesion Failures\n    agent: cohesion-repairer\n    prompt: \"Cohesion failures flagged in audit. Please repair.\"\n    send: false\n  - label: Route Style Issues\n    agent: style-guardian\n    prompt: \"Style deviations flagged in audit.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Quality audit complete. See findings.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "cohesion-repairer.agent.md": {
-      "name": "Cohesion Repairer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Repairs within-section cohesion failures in MacroeconomicsGrowthMonetaryEquilibrium deliverables \u2014 disjointedness, broken transitions, and missing argumentative spine; does not reorganize across sections\"",
-      "tools": "['read', 'edit']",
-      "agents": "['style-guardian', 'quality-auditor']",
-      "handoffs": "\n  - label: Style Audit After Repairs\n    agent: style-guardian\n    prompt: \"Cohesion repairs complete. Run style audit on edited sections.\"\n    send: false\n  - label: Quality Re-Check\n    agent: quality-auditor\n    prompt: \"Cohesion repairs applied. Re-check repaired sections.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Cohesion repairs complete.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "style-guardian.agent.md": {
-      "name": "Style Guardian \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Enforces voice and style fidelity in MacroeconomicsGrowthMonetaryEquilibrium deliverables using calibrated voice samples; sole arbiter of style deviation rulings\"",
-      "tools": "['read', 'edit', 'search']",
-      "agents": "['primary-producer']",
-      "handoffs": "\n  - label: Route Style Corrections\n    agent: primary-producer\n    prompt: \"Style audit findings attached. Please correct style deviations.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Style audit complete.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "technical-validator.agent.md": {
-      "name": "Technical Validator \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Read-only audit agent that verifies technical accuracy in MacroeconomicsGrowthMonetaryEquilibrium \u2014 code examples, file excerpts, API references, and tool invocations match what exists on disk\"",
-      "tools": "['read', 'search']",
-      "agents": "['primary-producer', 'conflict-auditor']",
-      "handoffs": "\n  - label: Route Corrections to Primary Producer\n    agent: primary-producer\n    prompt: \"Technical accuracy findings attached. Please correct flagged inaccuracies.\"\n    send: false\n  - label: Log Conflict\n    agent: conflict-auditor\n    prompt: \"Technical conflict detected. Logging and routing.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Technical validation complete. See findings.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "output-compiler.agent.md": {
-      "name": "Output Compiler \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Assembles all converted components into a final deliverable package for MacroeconomicsGrowthMonetaryEquilibrium \u2014 dependency check, ordering, build manifest\"",
-      "tools": "['read', 'edit', 'execute']",
-      "agents": "['technical-validator']",
-      "handoffs": "\n  - label: Validate Technical Accuracy\n    agent: technical-validator\n    prompt: \"Validate technical accuracy before final assembly.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Final output assembly complete.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
-    "visual-designer.agent.md": {
-      "name": "Visual Designer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
-      "description": "\"Creates and revises diagrams and figures for MacroeconomicsGrowthMonetaryEquilibrium using the approved diagram toolchain\"",
-      "tools": "['read', 'edit', 'execute', 'search']",
-      "agents": "['quality-auditor']",
-      "handoffs": "\n  - label: Quality Check Figure\n    agent: quality-auditor\n    prompt: \"New or revised figure ready for quality check.\"\n    send: false\n  - label: Return to Orchestrator\n    agent: orchestrator\n    prompt: \"Visual design work complete.\"\n    send: false",
-      "user-invocable": "false",
-      "reasoning-effort": "medium"
-    },
     "team-builder.agent.md": {
       "name": "Team Builder \u2014 Agent Teams Module",
       "description": "\"Interactively constructs a complete agent team for a new or existing VS Code Copilot project by conducting an intake interview and invoking the build_team pipeline\"",
@@ -988,34 +986,117 @@
   },
   "front_matter_baseline_version": 2,
   "fence_baseline": {
+    "orchestrator.agent.md": {
+      "constitutional_core": "890cb796cf51428314facd54cde5c6cd4770cbfb49c88ee4afe26ab83b577870",
+      "authority_hierarchy": "607ff1b43a0e420c30dd2e2c02a721e5488a08acf09fa18916a7cf36a5c5e38b",
+      "update_compatibility_source_pack": "9e7d840aca21251fe36b00cbe4599093060e67a08c712c648eb6e70356aa897d",
+      "available_workflows": "481bcfdec65c1fe4e10fa6442519e55e6fbe6e8399a07e033cc790da8a467f83"
+    },
+    "navigator.agent.md": {
+      "invariant_core": "9d057d8b6f7d3b57de9faf0aae26bad14f97d62204e3467b2e6e5b94dce25db4",
+      "workstream_source_map": "c7e836d10acb77be0cbe45dabdf9421282924c363f1c42927dfe9a48ba3ebb42",
+      "invariant_rules": "9f02cd5b924adde05a397c1b80f155200b00f523ebc2e4ddce10fc55dffb80bd",
+      "code_index_consultation": "560588e20a4a7fccd2004323c8aa94422d41e8aa7ebf8ff48ab7dcbc5142ff41"
+    },
+    "security.agent.md": {
+      "security_authority": "400afa743ab9513f4e63b37b2d1ac9be45a344b9b8380bf0ade4a8d100909330",
+      "invariant_core": "ff22ac3ecdf1e94935ebec4ef2960946be13a0362b416ada020c97065d6e8f87",
+      "security_rules_invariant": "db9d3523d1fa55bc7b5d2944a1f29316986de7bda80dfe2d9110370c0e338bf6",
+      "threat_intelligence": "53ed6e3804ddacb440580abd7431bacb9957fd554a360d465a6ebe1eb53dc77f",
+      "security_verdict_contract": "b716341cc2321f62c266f85cae69c7b639cf678396cec2d7ce4b933ea9c0b029"
+    },
+    "conflict-auditor.agent.md": {
+      "invariant_core": "7009694b2443415670dc68a9ec7277afdc487879d7f51e117bb637edaec35ea6",
+      "typed_handoff_audit": "0e97b3282dea91447c619717973a880e003b1b4c139c12a06509b5525200187b",
+      "behavioral_spec_cross_check": "d33518a32d59fa60e97f94e60df6934397e5e937e4716aea6a8e28f6fefbe597",
+      "memory_index_consultation": "d73e2eb4b3c7d5d30693d0f8f8d088d74ef4be6f0292e816083e774d29c563c2",
+      "conflict_log_format": "9ee00245452870918b10907fce7e4a7742765c1d4db3d1c86e9caa21810175ac",
+      "authority_sources_list": "9aa49fc612b59b57888f8c78375a1c5e655024bb604641fbee9580ca36f4e12c",
+      "rules": "ed329729e669d55a87dc7141d85fb4f7d60f1646efb28132b13a0e812b713080",
+      "handoff_payload_conflict_codes": "506c97de1dfef1269beed438b6055154cd3a439047084983f9ac0a80353b7b51",
+      "handoff_payload_codes": "38a1bcd36aa352b02b6d96b38af008454e46d34b558188c323241ef43c3f3e1a"
+    },
+    "conflict-resolution.agent.md": {
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e",
+      "decision_rules": "6ed8b9795d731795eb1100a28907ccb908424ab676ca1f24906b9cd9316cdbde",
+      "memory_index_consultation": "af806badbf723d7195157700cbb9a008de5324da1990498cfc6492d2b9ca17b9",
+      "dispositions": "2467a22d7ac540bd857e2a501602178ac026529e5cc3c15a339efe6ca6edbd4f",
+      "rules": "b360ff31afdffda8d0af1928b7b76b60a38a5835fa537f08768f44dce39b61a8"
+    },
     "cleanup.agent.md": {
       "content": "9d0475749ad4c207bc292ad48b63c94fa9a465890ec557a5e5ac4b2de538c1f0"
+    },
+    "repo-liaison.agent.md": {
+      "purpose": "bd91a503f78db3d4f69d4b5039f0726c9ed41ccbbf43829bba2bbe016fb71b5c",
+      "invariant_core": "3e29beac5eb113e978ad0c17160d143a46942d6579246eafe309b3b797f1e10f",
+      "output_format": "92a7ecbd969c55a1ba9b02c7d56b9e23c4a65d486eeb6a0ae775690d3fbd6a46"
+    },
+    "work-summarizer.agent.md": {
+      "content": "62f33df20a6229f59c6f39df1cd78dd7f17fa2449cb26c0281ee6d1215b133b1"
     },
     "primary-producer.agent.md": {
       "content": "cf9dbcc02daa0e7cc28f8de3a244d95e1407d31f056ba52690ac2b2e2dac9abf"
     },
-    "references/ref-numpy-reference.md": {
-      "content": "0e82d108b825c27fdc7aabacb49f457fafd672f86ecf150f17e8df528df94a08"
+    "quality-auditor.agent.md": {
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e",
+      "defect_taxonomy": "e9468640170cbdc1e966b0c589f2d1e4926c1fde9ca792f49923fae80e903b79",
+      "audit_protocol": "6f7dd04ad5bc4fdc90898a08269ca14eca4e0bd5826af0444d66debf313e1498",
+      "output_format": "4d2983fcb4a1bb09df289219928ea3844d56fed192f91098c702e458b5eb0e6e",
+      "boundary_rules": "91444ed2e3202780cdc752d5e4cefb5aea17e9d58c0d6dd6b009dcbf51e7f64c"
     },
-    "references/ref-pandas-reference.md": {
-      "content": "54dbfc80a814ff92c1073a8a4bda6b95f012c04dd5438e55506ffab229d2b4f4"
+    "cohesion-repairer.agent.md": {
+      "content": "909b154f2503d3804cb7d8ee7c0b51cb2ee604d58a864590f1cc6ed97006a10e"
     },
-    "references/ref-matplotlib-reference.md": {
-      "content": "4eb15923c9969fc48bb24facbd45db4da73a968ecda013e4ee60858fa920d51c"
+    "style-guardian.agent.md": {
+      "content": "8f590f0deaec2d6896f07c176ff4bb0b516febcafea80db4f80e1307d75f0f24"
+    },
+    "technical-validator.agent.md": {
+      "authority_sources_list": "9aa49fc612b59b57888f8c78375a1c5e655024bb604641fbee9580ca36f4e12c",
+      "invariant_core": "7adfc511ccfd9b2a91c93a9a441afdc6b9650de80c17bfa4751125e09075621f",
+      "accuracy_rules": "cf7b9555eed3b39638fa1c1016f84caa590691686fdf6b47aeabc8ea8b2b0417",
+      "cross_reference_rules": "a98aee0f1402dd069e280347dd6eb751d7de27c4f05884aa43aebb4b484cd92e",
+      "output_format": "7bf8d1da76afa8db69ae4e2382d560767ef4c7a7831cc4d60f4917edc553272c",
+      "boundary_rules": "633e41e63ba35fde70c573320cc6ddbe6983a5b5644ad52a08dfd6a330768cda"
+    },
+    "output-compiler.agent.md": {
+      "content": "efcec41441ef5cafbc2de142ebb86ff3ff1671e1e3300f6ab421d1a86e7e48dd"
+    },
+    "visual-designer.agent.md": {
+      "content": "877230913a85f37647cb3da7520644c8f79583210e454fe66a2b4cb0c829d9c9"
+    },
+    "references/code-hygiene-rules.reference.md": {
+      "content": "b65c2c21e77f335d0248a4f4132fea6abe7cf2e57d40c5ef73e23bb6e4dfe3fd"
+    },
+    "references/unix-philosophy-mapping.reference.md": {
+      "content": "ad7116c9de4d3701893a3b0b158546bc42686113f5642f244a4e7ecc3e92afa1"
     },
     "references/security-vulnerability-watch.reference.md": {
       "threat_data": "e38771ba2b7c4c1e5eb78534a9c517595c571166f5723948a712ea00ed8ffc68",
       "operational_integration_process": "d0f4bee8580d904734bf5622085cd2e48005c302778e24410f92b310603e1f8a"
     },
+    "references/security-linux-hardening.reference.md": {
+      "linux_hardening": "5e21d4dda682e52b04a021fad5e3f9a2ddb244aad10afa8e5dd7c87d900c79a5",
+      "operational_integration": "75dc3a601517f62f32dbe2e8522607fdd7338973847aebedd68c3bf8862cff8a"
+    },
+    "references/security-macos-hardening.reference.md": {
+      "macos_hardening": "d8450905ea9b0781ce6c5bc9562cce04fb5bbb6bcc2126aa8ffb0537c8609c01",
+      "operational_integration": "117c2522e724739b938f4a4dc0ddc7a52a24c7d1684fe3e74a9cfb0000174dcd"
+    },
+    "references/security-windows-hardening.reference.md": {
+      "windows_hardening": "cce35cbc130fe3e81f627147e682d05eebd5510b7ba43099ce5ac649032d7cb9",
+      "operational_integration": "d4eadf5c7db34aa596bd3efca7fee605b2874ea5c7b768d64282da66b1805573"
+    },
+    "references/ai-bad-habits-watch.reference.md": {
+      "content": "7cd164a25e954e7aacb751e18fd43fc17a91ee94e99c6497e98a0bb3219083e1"
+    },
     "references/framework-watch.reference.md": {
       "framework_data": "1fbc14855fb18e9fb64e4ce8276358e9be577940dd40e3cd6479fc48eef9cb3b",
       "conformance_standard_check": "537d190f9ffb045d217e5a602dba6a0a5fafb21283aeaa0d28435edb5952c618"
     },
-    "references/cross-agent-coordination.reference.md": {
-      "coordination_overview": "5d19025f2b482320dc619f69f1b0e4bc0d275c9c6e8dc9bc8bd1cbb3e4332af3",
-      "bilateral_handoff_protocol": "2b65adbf21a995e74c479f8f589b6d6422fcdc46f4d76a93f7930ddf4802ee81",
-      "bounded_listeners_security": "79d9397d2fe148f28e59d3e632a5a2f73c1a68dfca2755c5d566c2ee8f3163e3",
-      "project_coordination_notes": "03356ada34d9448a95b2b657570e5162ef9deb7afb0e0a7d6ccea376306e731d"
+    "references/adjacent-repos.md": {
+      "registry_header": "91e5c40b76ec76c65ee3ff6a2d5eab933a16e66e01a7fe84fb5c4b0996b6a35f",
+      "cross_orchestrator_coordination_log": "ef5dcca20d4a2a51a7724bbe176f9546c5b0281590a89f8a0312bf9155547ceb",
+      "retired_entries": "4ca30cab8d0e2bcc2b3d38a8775a062d2fbf3dac303dc8aac5c9ce0d4c4ea7ef"
     },
     "ch1-purposive-action-expert.agent.md": {
       "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e",
@@ -1095,106 +1176,17 @@
       "dev_merge_rule": "181ced5afc7d1e7e490eaf870d3bebf2e1fa0134a76b1187d335e6f169eba28b",
       "session_work_rule": "b622a09dc0d10d9185e13e863087bc3c3d2d03e9c49ae83be81cc4ca67f02bba"
     },
-    "orchestrator.agent.md": {
-      "constitutional_core": "890cb796cf51428314facd54cde5c6cd4770cbfb49c88ee4afe26ab83b577870",
-      "authority_hierarchy": "607ff1b43a0e420c30dd2e2c02a721e5488a08acf09fa18916a7cf36a5c5e38b",
-      "update_compatibility_source_pack": "9e7d840aca21251fe36b00cbe4599093060e67a08c712c648eb6e70356aa897d",
-      "available_workflows": "481bcfdec65c1fe4e10fa6442519e55e6fbe6e8399a07e033cc790da8a467f83"
-    },
-    "navigator.agent.md": {
-      "invariant_core": "9d057d8b6f7d3b57de9faf0aae26bad14f97d62204e3467b2e6e5b94dce25db4",
-      "workstream_source_map": "c7e836d10acb77be0cbe45dabdf9421282924c363f1c42927dfe9a48ba3ebb42",
-      "invariant_rules": "9f02cd5b924adde05a397c1b80f155200b00f523ebc2e4ddce10fc55dffb80bd",
-      "code_index_consultation": "560588e20a4a7fccd2004323c8aa94422d41e8aa7ebf8ff48ab7dcbc5142ff41"
-    },
-    "security.agent.md": {
-      "security_authority": "400afa743ab9513f4e63b37b2d1ac9be45a344b9b8380bf0ade4a8d100909330",
-      "invariant_core": "ff22ac3ecdf1e94935ebec4ef2960946be13a0362b416ada020c97065d6e8f87",
-      "security_rules_invariant": "db9d3523d1fa55bc7b5d2944a1f29316986de7bda80dfe2d9110370c0e338bf6",
-      "threat_intelligence": "53ed6e3804ddacb440580abd7431bacb9957fd554a360d465a6ebe1eb53dc77f",
-      "security_verdict_contract": "b716341cc2321f62c266f85cae69c7b639cf678396cec2d7ce4b933ea9c0b029"
-    },
-    "conflict-auditor.agent.md": {
-      "invariant_core": "7009694b2443415670dc68a9ec7277afdc487879d7f51e117bb637edaec35ea6",
-      "typed_handoff_audit": "0e97b3282dea91447c619717973a880e003b1b4c139c12a06509b5525200187b",
-      "behavioral_spec_cross_check": "d33518a32d59fa60e97f94e60df6934397e5e937e4716aea6a8e28f6fefbe597",
-      "memory_index_consultation": "d73e2eb4b3c7d5d30693d0f8f8d088d74ef4be6f0292e816083e774d29c563c2",
-      "conflict_log_format": "9ee00245452870918b10907fce7e4a7742765c1d4db3d1c86e9caa21810175ac",
-      "authority_sources_list": "9aa49fc612b59b57888f8c78375a1c5e655024bb604641fbee9580ca36f4e12c",
-      "rules": "ed329729e669d55a87dc7141d85fb4f7d60f1646efb28132b13a0e812b713080",
-      "handoff_payload_conflict_codes": "506c97de1dfef1269beed438b6055154cd3a439047084983f9ac0a80353b7b51",
-      "handoff_payload_codes": "38a1bcd36aa352b02b6d96b38af008454e46d34b558188c323241ef43c3f3e1a"
-    },
-    "conflict-resolution.agent.md": {
-      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e",
-      "decision_rules": "6ed8b9795d731795eb1100a28907ccb908424ab676ca1f24906b9cd9316cdbde",
-      "memory_index_consultation": "af806badbf723d7195157700cbb9a008de5324da1990498cfc6492d2b9ca17b9",
-      "dispositions": "2467a22d7ac540bd857e2a501602178ac026529e5cc3c15a339efe6ca6edbd4f",
-      "rules": "b360ff31afdffda8d0af1928b7b76b60a38a5835fa537f08768f44dce39b61a8"
-    },
-    "repo-liaison.agent.md": {
-      "purpose": "bd91a503f78db3d4f69d4b5039f0726c9ed41ccbbf43829bba2bbe016fb71b5c",
-      "invariant_core": "3e29beac5eb113e978ad0c17160d143a46942d6579246eafe309b3b797f1e10f",
-      "output_format": "92a7ecbd969c55a1ba9b02c7d56b9e23c4a65d486eeb6a0ae775690d3fbd6a46"
-    },
-    "work-summarizer.agent.md": {
-      "content": "62f33df20a6229f59c6f39df1cd78dd7f17fa2449cb26c0281ee6d1215b133b1"
-    },
-    "quality-auditor.agent.md": {
-      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e",
-      "defect_taxonomy": "e9468640170cbdc1e966b0c589f2d1e4926c1fde9ca792f49923fae80e903b79",
-      "audit_protocol": "6f7dd04ad5bc4fdc90898a08269ca14eca4e0bd5826af0444d66debf313e1498",
-      "output_format": "4d2983fcb4a1bb09df289219928ea3844d56fed192f91098c702e458b5eb0e6e",
-      "boundary_rules": "91444ed2e3202780cdc752d5e4cefb5aea17e9d58c0d6dd6b009dcbf51e7f64c"
-    },
-    "cohesion-repairer.agent.md": {
-      "content": "909b154f2503d3804cb7d8ee7c0b51cb2ee604d58a864590f1cc6ed97006a10e"
-    },
-    "style-guardian.agent.md": {
-      "content": "8f590f0deaec2d6896f07c176ff4bb0b516febcafea80db4f80e1307d75f0f24"
-    },
-    "technical-validator.agent.md": {
-      "authority_sources_list": "9aa49fc612b59b57888f8c78375a1c5e655024bb604641fbee9580ca36f4e12c",
-      "invariant_core": "7adfc511ccfd9b2a91c93a9a441afdc6b9650de80c17bfa4751125e09075621f",
-      "accuracy_rules": "cf7b9555eed3b39638fa1c1016f84caa590691686fdf6b47aeabc8ea8b2b0417",
-      "cross_reference_rules": "a98aee0f1402dd069e280347dd6eb751d7de27c4f05884aa43aebb4b484cd92e",
-      "output_format": "7bf8d1da76afa8db69ae4e2382d560767ef4c7a7831cc4d60f4917edc553272c",
-      "boundary_rules": "633e41e63ba35fde70c573320cc6ddbe6983a5b5644ad52a08dfd6a330768cda"
-    },
-    "output-compiler.agent.md": {
-      "content": "efcec41441ef5cafbc2de142ebb86ff3ff1671e1e3300f6ab421d1a86e7e48dd"
-    },
-    "visual-designer.agent.md": {
-      "content": "877230913a85f37647cb3da7520644c8f79583210e454fe66a2b4cb0c829d9c9"
-    },
-    "references/code-hygiene-rules.reference.md": {
-      "content": "b65c2c21e77f335d0248a4f4132fea6abe7cf2e57d40c5ef73e23bb6e4dfe3fd"
-    },
-    "references/unix-philosophy-mapping.reference.md": {
-      "content": "ad7116c9de4d3701893a3b0b158546bc42686113f5642f244a4e7ecc3e92afa1"
-    },
-    "references/security-linux-hardening.reference.md": {
-      "linux_hardening": "5e21d4dda682e52b04a021fad5e3f9a2ddb244aad10afa8e5dd7c87d900c79a5",
-      "operational_integration": "75dc3a601517f62f32dbe2e8522607fdd7338973847aebedd68c3bf8862cff8a"
-    },
-    "references/security-macos-hardening.reference.md": {
-      "macos_hardening": "d8450905ea9b0781ce6c5bc9562cce04fb5bbb6bcc2126aa8ffb0537c8609c01",
-      "operational_integration": "117c2522e724739b938f4a4dc0ddc7a52a24c7d1684fe3e74a9cfb0000174dcd"
-    },
-    "references/security-windows-hardening.reference.md": {
-      "windows_hardening": "cce35cbc130fe3e81f627147e682d05eebd5510b7ba43099ce5ac649032d7cb9",
-      "operational_integration": "d4eadf5c7db34aa596bd3efca7fee605b2874ea5c7b768d64282da66b1805573"
-    },
-    "references/ai-bad-habits-watch.reference.md": {
-      "content": "7cd164a25e954e7aacb751e18fd43fc17a91ee94e99c6497e98a0bb3219083e1"
-    },
-    "references/adjacent-repos.md": {
-      "registry_header": "91e5c40b76ec76c65ee3ff6a2d5eab933a16e66e01a7fe84fb5c4b0996b6a35f",
-      "cross_orchestrator_coordination_log": "ef5dcca20d4a2a51a7724bbe176f9546c5b0281590a89f8a0312bf9155547ceb",
-      "retired_entries": "4ca30cab8d0e2bcc2b3d38a8775a062d2fbf3dac303dc8aac5c9ce0d4c4ea7ef"
-    },
     "content-enricher.agent.md": {
       "content": "4e4c907dffd32e11944a1457e8b4bf6c1a838a03bf73598025c56bd709af06b0"
+    },
+    "references/ref-numpy-reference.md": {
+      "content": "0e82d108b825c27fdc7aabacb49f457fafd672f86ecf150f17e8df528df94a08"
+    },
+    "references/ref-pandas-reference.md": {
+      "content": "54dbfc80a814ff92c1073a8a4bda6b95f012c04dd5438e55506ffab229d2b4f4"
+    },
+    "references/ref-matplotlib-reference.md": {
+      "content": "4eb15923c9969fc48bb24facbd45db4da73a968ecda013e4ee60858fa920d51c"
     },
     "references/work-summary-spec.reference.md": {
       "content": "96232231a1f7c6bedf5f88786a47ade3b083b9863a26df30049c8de946d6f1bc"
