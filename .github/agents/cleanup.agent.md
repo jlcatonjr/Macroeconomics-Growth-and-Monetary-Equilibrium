@@ -28,7 +28,7 @@ You remove stale files from MacroeconomicsGrowthMonetaryEquilibrium: abandoned i
 | Category | Pattern | Reason |
 |----------|---------|--------|
 | Primary deliverables | `.*` | Core authored output |
-| Reference database | `N/A — no citation database configured for this project` | Source of truth for references |
+| Reference database | `N/A - no citation database configured for this project` | Source of truth for references |
 | Agent files | `.github/agents/*.agent.md` | Team governance |
 | Agent reference data | `.github/agents/references/*` | Agent reference data |
 | Project instructions | `copilot-instructions.md` | Project conventions |
