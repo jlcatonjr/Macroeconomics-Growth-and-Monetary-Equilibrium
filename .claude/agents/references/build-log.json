@@ -1,14 +1,14 @@
 {
   "schema_version": "1.5",
-  "agentteams_version": "1.4.0",
+  "agentteams_version": "1.5.6",
   "agentteams_source": {
-    "kind": "vcs-pin",
-    "commit": "71b8379020e276cf9600c9a7d3255b5ec1985fa4",
+    "kind": "checkout",
+    "commit": "3347acb3a53390fbab3ca2ba603f9918cab93fda",
     "branch": null,
     "dirty": false,
-    "on_remote": null
+    "on_remote": true
   },
-  "generated_at": "2026-12-07T22:05:23.294345+00:00",
+  "generated_at": "2026-12-15T03:10:43.619248+00:00",
   "project_name": "MacroeconomicsGrowthMonetaryEquilibrium",
   "framework": "claude",
   "project_type": "data-pipeline",
@@ -79,7 +79,7 @@
     "universal/ai-bad-habits-watch.reference.template.md": "3265a4ef0b7e5f7a",
     "universal/framework-watch.reference.template.md": "ca23bcc73afc2e2a",
     "universal/adjacent-repos.reference.template.md": "3c6022a8f46f28c1",
-    "universal/cross-agent-coordination.reference.template.md": "3ef5e2c58a4541bd",
+    "universal/cross-agent-coordination.reference.template.md": "f054c50af5823ea3",
     "universal/handoff-request.template.md": "abb7061efa305640",
     "universal/github-workflows-merge.reference.template.md": "ae42a053c497c1c6",
     "universal/branch-lifecycle.reference.template.md": "49d996d0d76b3fe7",
@@ -648,11 +648,15 @@
     "repo-liaison",
     "git-operations"
   ],
-  "manifest_fingerprint": "fb37760d64b9ab14",
-  "fingerprint_algo_version": 1,
+  "manifest_fingerprint": "bf6c387e7be0fb56",
+  "fingerprint_algo_version": 2,
   "file_hashes": {
-    "references/security-vulnerability-watch.json": "23839a5fe28dc4f7",
-    "references/security-vulnerability-watch.reference.md": "155683bd71b9e505",
+    "references/security-vulnerability-watch.reference.md": "fd28de45c44b1ed9",
+    "references/security-vulnerability-watch.json": "778d9389fcffeea2",
+    "references/framework-watch.reference.md": "3766e950663513f8",
+    "references/cross-agent-coordination.reference.md": "db257d9c01fcf69b",
+    "../CLAUDE.md": "fc725a06ed90dc9a",
+    "../settings.coord-inbox.example.json": "8aaa15737fe673c3",
     "references/runtime-handoffs.json": "159c956fc339de08",
     "orchestrator.md": "03324df413353710",
     "navigator.md": "8cb544df3b08e8db",
@@ -955,8 +959,34 @@
   "front_matter_baseline_version": 2,
   "fence_baseline": {
     "references/security-vulnerability-watch.reference.md": {
-      "threat_data": "dedc40c47ded4431a2337e2d3240b54d0f3c000a3f86733f4e7b7ced99991d56",
+      "threat_data": "d236fd6982c61562fef83a83ec76fe65035a39ae2791e32b8f9f1dc131ed989e",
       "operational_integration_process": "d0f4bee8580d904734bf5622085cd2e48005c302778e24410f92b310603e1f8a"
+    },
+    "references/framework-watch.reference.md": {
+      "framework_data": "68b507e2873dfde0580754690e9dd8874330b1fc20efc210cff6e2e5d2435f6e",
+      "operational_integration_process": "157d0f536d83f2a774e8b4520699ed625464572a33f1eb05f8e57498b91e1361",
+      "conformance_standard_check": "537d190f9ffb045d217e5a602dba6a0a5fafb21283aeaa0d28435edb5952c618"
+    },
+    "references/cross-agent-coordination.reference.md": {
+      "coordination_overview": "5d19025f2b482320dc619f69f1b0e4bc0d275c9c6e8dc9bc8bd1cbb3e4332af3",
+      "bilateral_handoff_protocol": "2b65adbf21a995e74c479f8f589b6d6422fcdc46f4d76a93f7930ddf4802ee81",
+      "bounded_listeners_security": "79d9397d2fe148f28e59d3e632a5a2f73c1a68dfca2755c5d566c2ee8f3163e3",
+      "project_coordination_notes": "03356ada34d9448a95b2b657570e5162ef9deb7afb0e0a7d6ccea376306e731d"
+    },
+    "../CLAUDE.md": {
+      "project_overview": "292b27bf935c024801f322806d29883781c72525117ab65b967c22db5d86d5f2",
+      "directory_structure": "20ad1894201c9979c88800f950fd5fe7080186690448a004b1a340b5c631980f",
+      "output_conventions": "87dad5f529bf701cf53c9d4e8fcae73f6008a8f843c2f18480eb5766b3d765cc",
+      "agent_team": "11d25ed1b59d55dbe8c5e0f3090c17e4ee16ed995e9b9e7f59b4764de490a71e",
+      "tone_and_style": "d0b42a0c3d2c045dbbe4e980eb42023b1b31915d93e219545a8f78de1dcece24",
+      "authority_hierarchy": "b3adf32a620ab1e71d5564b3af8ba8b054b68f5825e5c262230bc8a7af9e6a80",
+      "constitutional_core": "8896ee5fe6cdad80af39a7de4b5a73f3da7d98efaf5f0b7db4f3fbc7b41a6f17",
+      "governed_workspace_term": "a39e0651fb10fb1e9a0873370eca9e8e26de3725455fed1f3cbd0885175a2934",
+      "source_repositories": "84916180df87eae911e86add2df7a36ec182689472f8ba576e9bb5a6c9d716c5",
+      "toolchain_group_rule": "b298e556b034532ccb790b7180c8ebf0d9034240d11f636e334ffbda126b425d",
+      "github_management_rule": "75b73d6e301c13aaaec4229cc858a956dff7d0f45db269fe143ed488e6b3e943",
+      "dev_merge_rule": "181ced5afc7d1e7e490eaf870d3bebf2e1fa0134a76b1187d335e6f169eba28b",
+      "session_work_rule": "b622a09dc0d10d9185e13e863087bc3c3d2d03e9c49ae83be81cc4ca67f02bba"
     },
     "orchestrator.md": {
       "constitutional_core": "890cb796cf51428314facd54cde5c6cd4770cbfb49c88ee4afe26ab83b577870",
@@ -1176,6 +1206,21 @@
     }
   },
   "prompt_root_hashes": {
+    ".claude/CLAUDE.md": {
+      "project_overview": "292b27bf935c024801f322806d29883781c72525117ab65b967c22db5d86d5f2",
+      "directory_structure": "20ad1894201c9979c88800f950fd5fe7080186690448a004b1a340b5c631980f",
+      "output_conventions": "87dad5f529bf701cf53c9d4e8fcae73f6008a8f843c2f18480eb5766b3d765cc",
+      "agent_team": "11d25ed1b59d55dbe8c5e0f3090c17e4ee16ed995e9b9e7f59b4764de490a71e",
+      "tone_and_style": "d0b42a0c3d2c045dbbe4e980eb42023b1b31915d93e219545a8f78de1dcece24",
+      "authority_hierarchy": "b3adf32a620ab1e71d5564b3af8ba8b054b68f5825e5c262230bc8a7af9e6a80",
+      "constitutional_core": "8896ee5fe6cdad80af39a7de4b5a73f3da7d98efaf5f0b7db4f3fbc7b41a6f17",
+      "governed_workspace_term": "a39e0651fb10fb1e9a0873370eca9e8e26de3725455fed1f3cbd0885175a2934",
+      "source_repositories": "84916180df87eae911e86add2df7a36ec182689472f8ba576e9bb5a6c9d716c5",
+      "toolchain_group_rule": "b298e556b034532ccb790b7180c8ebf0d9034240d11f636e334ffbda126b425d",
+      "github_management_rule": "75b73d6e301c13aaaec4229cc858a956dff7d0f45db269fe143ed488e6b3e943",
+      "dev_merge_rule": "181ced5afc7d1e7e490eaf870d3bebf2e1fa0134a76b1187d335e6f169eba28b",
+      "session_work_rule": "b622a09dc0d10d9185e13e863087bc3c3d2d03e9c49ae83be81cc4ca67f02bba"
+    },
     ".claude/agents/SETUP-REQUIRED.md": {
       "content": "32d50465f60d972d10b599446a2a5b6d3191ee92299a653a1a2a076fd0e13432"
     },

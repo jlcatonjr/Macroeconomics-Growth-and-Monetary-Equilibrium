@@ -54,7 +54,7 @@
 
 - claude: Read, Edit, Write, Grep, Glob, Bash — may write and run commands (assume so)
 - copilot: read, edit, search, execute — may write and run commands (assume so)
-- goose: developer, analyze, agentteams_readfs — may write and run commands (assume so)
+- goose: developer — may write and run commands (assume so)
 - codex: sandbox_mode=workspace-write — may write and run commands (assume so)
 - grok: Read, Edit, Write, Grep, Glob, Bash — may write and run commands (assume so)
 

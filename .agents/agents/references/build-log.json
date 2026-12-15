@@ -1,14 +1,14 @@
 {
   "schema_version": "1.5",
-  "agentteams_version": "1.4.0",
+  "agentteams_version": "1.5.6",
   "agentteams_source": {
-    "kind": "vcs-pin",
-    "commit": "71b8379020e276cf9600c9a7d3255b5ec1985fa4",
+    "kind": "checkout",
+    "commit": "3347acb3a53390fbab3ca2ba603f9918cab93fda",
     "branch": null,
     "dirty": false,
-    "on_remote": null
+    "on_remote": true
   },
-  "generated_at": "2026-12-07T22:06:06.116943+00:00",
+  "generated_at": "2026-12-15T03:11:23.726390+00:00",
   "project_name": "MacroeconomicsGrowthMonetaryEquilibrium",
   "framework": "antigravity",
   "project_type": "data-pipeline",
@@ -39,7 +39,10 @@
     "advanced-macroeconomics",
     "data-homework"
   ],
-  "files_written": [],
+  "files_written": [
+    ".agents/rules/agentteams-antigravity-runtime.md",
+    ".agents/rules/agentteams-orchestrator-bridge.md"
+  ],
   "manual_required": 41,
   "template_hashes": {
     "universal/orchestrator.template.md": "e14cd517443470e1",
@@ -79,7 +82,7 @@
     "universal/ai-bad-habits-watch.reference.template.md": "3265a4ef0b7e5f7a",
     "universal/framework-watch.reference.template.md": "ca23bcc73afc2e2a",
     "universal/adjacent-repos.reference.template.md": "3c6022a8f46f28c1",
-    "universal/cross-agent-coordination.reference.template.md": "3ef5e2c58a4541bd",
+    "universal/cross-agent-coordination.reference.template.md": "f054c50af5823ea3",
     "universal/handoff-request.template.md": "abb7061efa305640",
     "universal/github-workflows-merge.reference.template.md": "ae42a053c497c1c6",
     "universal/branch-lifecycle.reference.template.md": "49d996d0d76b3fe7",
@@ -641,11 +644,18 @@
     "repo-liaison",
     "git-operations"
   ],
-  "manifest_fingerprint": "552b020343e0c687",
-  "fingerprint_algo_version": 1,
+  "manifest_fingerprint": "6411eba73b8859a1",
+  "fingerprint_algo_version": 2,
   "file_hashes": {
-    "references/security-vulnerability-watch.json": "5b825ea040e5df65",
-    "references/security-vulnerability-watch.reference.md": "f1ba09f8bb3a1b48",
+    "../rules/agentteams-antigravity-runtime.md": "63779bef076da802",
+    "../rules/agentteams-orchestrator-bridge.md": "8bc716d6fb8af927",
+    "references/security-vulnerability-watch.reference.md": "9291ef5a4cc37a1e",
+    "references/security-vulnerability-watch.json": "ba0f97fe181511ed",
+    "references/framework-watch.reference.md": "3766e950663513f8",
+    "references/cross-agent-coordination.reference.md": "db257d9c01fcf69b",
+    "../../AGENTS.md": "c747ba9227be5ea9",
+    "../hooks.agentteams.example.json": "e59309baf8b61f7d",
+    "../mcp_config.agentteams.json": "ab64749db46af6c3",
     "references/runtime-handoffs.json": "8b7965a0d2c93878",
     "orchestrator.md": "4b8b48f051d5d821",
     "navigator.md": "ac473d5e7ee23547",
@@ -693,12 +703,17 @@
     "ch11-central-banking-expert.md": "ce2473ae23c562e2",
     "advanced-macroeconomics-expert.md": "514f130615ab6c37",
     "data-homework-expert.md": "f2c7393270e7f759",
-    "../../AGENTS.md": "83b05831646bf7e4",
     "SETUP-REQUIRED.md": "32d50465f60d972d",
     "content-enricher.md": "dea807b09866a773",
     "references/pipeline-graph.md": "c643f6d439b5fe40"
   },
   "front_matter_baseline": {
+    "../rules/agentteams-antigravity-runtime.md": {
+      "trigger": "always_on"
+    },
+    "../rules/agentteams-orchestrator-bridge.md": {
+      "trigger": "always_on"
+    },
     "orchestrator.md": {
       "name": "orchestrator",
       "description": "\"Orchestrator \u2014 MacroeconomicsGrowthMonetaryEquilibrium (orchestrator)\"",
@@ -940,9 +955,42 @@
   },
   "front_matter_baseline_version": 2,
   "fence_baseline": {
+    "../rules/agentteams-antigravity-runtime.md": {
+      "content": "914b6e4fb8760f7e01b47adff35165f2829fc0325991c7fb543b2a93ff368f0d"
+    },
+    "../rules/agentteams-orchestrator-bridge.md": {
+      "content": "8840789f3af826b8aec03e0636446ae61235366a8e0117c724b13341c65a952a"
+    },
     "references/security-vulnerability-watch.reference.md": {
-      "threat_data": "dedc40c47ded4431a2337e2d3240b54d0f3c000a3f86733f4e7b7ced99991d56",
+      "threat_data": "d236fd6982c61562fef83a83ec76fe65035a39ae2791e32b8f9f1dc131ed989e",
       "operational_integration_process": "d0f4bee8580d904734bf5622085cd2e48005c302778e24410f92b310603e1f8a"
+    },
+    "references/framework-watch.reference.md": {
+      "framework_data": "68b507e2873dfde0580754690e9dd8874330b1fc20efc210cff6e2e5d2435f6e",
+      "operational_integration_process": "157d0f536d83f2a774e8b4520699ed625464572a33f1eb05f8e57498b91e1361",
+      "conformance_standard_check": "537d190f9ffb045d217e5a602dba6a0a5fafb21283aeaa0d28435edb5952c618"
+    },
+    "references/cross-agent-coordination.reference.md": {
+      "coordination_overview": "5d19025f2b482320dc619f69f1b0e4bc0d275c9c6e8dc9bc8bd1cbb3e4332af3",
+      "bilateral_handoff_protocol": "2b65adbf21a995e74c479f8f589b6d6422fcdc46f4d76a93f7930ddf4802ee81",
+      "bounded_listeners_security": "79d9397d2fe148f28e59d3e632a5a2f73c1a68dfca2755c5d566c2ee8f3163e3",
+      "project_coordination_notes": "03356ada34d9448a95b2b657570e5162ef9deb7afb0e0a7d6ccea376306e731d"
+    },
+    "../../AGENTS.md": {
+      "project_overview": "292b27bf935c024801f322806d29883781c72525117ab65b967c22db5d86d5f2",
+      "output_conventions": "87dad5f529bf701cf53c9d4e8fcae73f6008a8f843c2f18480eb5766b3d765cc",
+      "agent_team": "11d25ed1b59d55dbe8c5e0f3090c17e4ee16ed995e9b9e7f59b4764de490a71e",
+      "tone_and_style": "d0b42a0c3d2c045dbbe4e980eb42023b1b31915d93e219545a8f78de1dcece24",
+      "authority_hierarchy": "b3adf32a620ab1e71d5564b3af8ba8b054b68f5825e5c262230bc8a7af9e6a80",
+      "constitutional_core": "8896ee5fe6cdad80af39a7de4b5a73f3da7d98efaf5f0b7db4f3fbc7b41a6f17",
+      "constitutional_rules_baseline": "9ee209ce83e090762a0160aebed98811cc959a4e06dfeea42719c249e63527fe",
+      "governed_workspace_term": "7601a3d772c08e695ea8972579fd60e2d7c2326923218252297c75c2d457e2a7",
+      "source_repositories": "84916180df87eae911e86add2df7a36ec182689472f8ba576e9bb5a6c9d716c5",
+      "toolchain_group_rule": "b298e556b034532ccb790b7180c8ebf0d9034240d11f636e334ffbda126b425d",
+      "github_management_rule": "75b73d6e301c13aaaec4229cc858a956dff7d0f45db269fe143ed488e6b3e943",
+      "dev_merge_rule": "181ced5afc7d1e7e490eaf870d3bebf2e1fa0134a76b1187d335e6f169eba28b",
+      "session_work_rule": "b622a09dc0d10d9185e13e863087bc3c3d2d03e9c49ae83be81cc4ca67f02bba",
+      "antigravity_runtime": "8409f77adee7db508ac262bf60978cc4c902c9b908be08776cd803d132012d49"
     },
     "orchestrator.md": {
       "constitutional_core": "890cb796cf51428314facd54cde5c6cd4770cbfb49c88ee4afe26ab83b577870",
@@ -1144,22 +1192,6 @@
       "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e",
       "component_spec": "ef6364af655db9c2cf6261563d24a03be8232dc00085b3294d2ad0e3d4e55f5d",
       "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf"
-    },
-    "../../AGENTS.md": {
-      "project_overview": "292b27bf935c024801f322806d29883781c72525117ab65b967c22db5d86d5f2",
-      "output_conventions": "87dad5f529bf701cf53c9d4e8fcae73f6008a8f843c2f18480eb5766b3d765cc",
-      "agent_team": "11d25ed1b59d55dbe8c5e0f3090c17e4ee16ed995e9b9e7f59b4764de490a71e",
-      "tone_and_style": "d0b42a0c3d2c045dbbe4e980eb42023b1b31915d93e219545a8f78de1dcece24",
-      "authority_hierarchy": "b3adf32a620ab1e71d5564b3af8ba8b054b68f5825e5c262230bc8a7af9e6a80",
-      "constitutional_core": "8896ee5fe6cdad80af39a7de4b5a73f3da7d98efaf5f0b7db4f3fbc7b41a6f17",
-      "constitutional_rules_baseline": "9ee209ce83e090762a0160aebed98811cc959a4e06dfeea42719c249e63527fe",
-      "governed_workspace_term": "7601a3d772c08e695ea8972579fd60e2d7c2326923218252297c75c2d457e2a7",
-      "source_repositories": "84916180df87eae911e86add2df7a36ec182689472f8ba576e9bb5a6c9d716c5",
-      "toolchain_group_rule": "b298e556b034532ccb790b7180c8ebf0d9034240d11f636e334ffbda126b425d",
-      "github_management_rule": "75b73d6e301c13aaaec4229cc858a956dff7d0f45db269fe143ed488e6b3e943",
-      "dev_merge_rule": "181ced5afc7d1e7e490eaf870d3bebf2e1fa0134a76b1187d335e6f169eba28b",
-      "session_work_rule": "b622a09dc0d10d9185e13e863087bc3c3d2d03e9c49ae83be81cc4ca67f02bba",
-      "antigravity_runtime": "94c5eecc83d92a7f60c9491eba11cccd75093aaef7b9d9f7d8c65062e31c9f39"
     },
     "SETUP-REQUIRED.md": {
       "content": "32d50465f60d972d10b599446a2a5b6d3191ee92299a653a1a2a076fd0e13432"

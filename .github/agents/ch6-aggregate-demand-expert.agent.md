@@ -31,7 +31,7 @@ You are the domain expert for **Chapter 6 - Aggregate Demand** (component 6) in 
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-{MANUAL:COMPONENT_SPEC}
+Determinants of aggregate demand, the role of expectations, and interaction with aggregate supply. Includes review notebooks and data homework on inflation and nominal aggregates.
 
 ## Sections
 

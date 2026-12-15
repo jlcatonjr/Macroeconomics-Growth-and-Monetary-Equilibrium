@@ -1,8 +1,654 @@
 {
   "schema_version": "1.5",
-  "agentteams_version": "1.4.0",
-  "generated_at": "2026-12-07T13:39:43.962072+00:00",
+  "agentteams_version": "1.5.6",
+  "agentteams_source": {
+    "kind": "checkout",
+    "commit": "3347acb3a53390fbab3ca2ba603f9918cab93fda",
+    "branch": null,
+    "dirty": false,
+    "on_remote": true
+  },
+  "generated_at": "2026-12-15T03:13:22.883764+00:00",
   "project_name": "MacroeconomicsGrowthMonetaryEquilibrium",
+  "framework": "grok",
+  "project_type": "data-pipeline",
+  "archetypes": [
+    "primary-producer",
+    "quality-auditor",
+    "cohesion-repairer",
+    "style-guardian",
+    "technical-validator",
+    "output-compiler",
+    "visual-designer",
+    "pr-manager",
+    "pr-notifier",
+    "devops-bloat"
+  ],
+  "components": [
+    "ch1-purposive-action",
+    "ch2-entrepreneurship-supply-demand",
+    "ch3-elements-macroeconomics",
+    "ch4-aggregate-supply-growth",
+    "ch5-money",
+    "ch6-aggregate-demand",
+    "ch7-monetary-dynamics",
+    "ch8-money-credit-loanable-funds",
+    "ch9-is-lm",
+    "ch10-labor",
+    "ch11-central-banking",
+    "advanced-macroeconomics",
+    "data-homework"
+  ],
+  "files_written": [
+    ".grok/agents/references/ref-numpy-reference.md",
+    ".grok/agents/references/ref-pandas-reference.md",
+    ".grok/agents/references/ref-matplotlib-reference.md",
+    ".grok/agents/references/code-hygiene-rules.reference.md",
+    ".grok/agents/references/unix-philosophy-mapping.reference.md",
+    ".grok/agents/references/security-vulnerability-watch.reference.md",
+    ".grok/agents/references/security-vulnerability-watch.json",
+    ".grok/agents/references/security-linux-hardening.reference.md",
+    ".grok/agents/references/security-macos-hardening.reference.md",
+    ".grok/agents/references/security-windows-hardening.reference.md",
+    ".grok/agents/references/orchestrator-workflows.reference.md",
+    ".grok/agents/references/security-rules-detail.reference.md",
+    ".grok/agents/references/security-infrastructure-layers.reference.md",
+    ".grok/agents/references/ai-bad-habits-watch.reference.md",
+    ".grok/agents/references/framework-watch.reference.md",
+    ".grok/agents/references/adjacent-repos.md",
+    ".grok/agents/references/cross-agent-coordination.reference.md",
+    ".grok/agents/references/handoff-request.template.md",
+    ".grok/agents/references/github-workflows-merge.reference.md",
+    ".grok/agents/references/branch-lifecycle.reference.md",
+    ".grok/agents/references/work-summary-spec.reference.md",
+    ".grok/agents/references/work-summary-tooling.reference.md",
+    ".grok/agents/references/work-summary-backfill.reference.md",
+    ".grok/agents/references/work-summary-trigger-catalog.reference.md",
+    ".grok/agents/references/parallelization.reference.md",
+    ".grok/agents/references/net-benefit-prioritization.reference.md",
+    ".grok/agents/references/script-consolidation.reference.md",
+    ".grok/agents/references/sandbox-handoff.reference.md",
+    ".grok/agents/references/api-impact.reference.md",
+    ".grok/agents/references/operator-decision.reference.md",
+    ".grok/agents/references/instruction-authority.reference.md",
+    ".grok/agents/references/orchestrator-spawn-authority.reference.md",
+    ".grok/agents/references/redteam-methodology.reference.md",
+    ".grok/agents/references/retrospective-remediation.reference.md",
+    ".grok/agents/references/cli-tool-discovery.reference.md",
+    ".grok/agents/references/skill-generation.reference.md",
+    ".grok/agents/references/external-retrieval-quality-gate.reference.md",
+    ".grok/agents/references/devops-bloat.reference.md",
+    ".grok/agents/SETUP-REQUIRED.md",
+    ".grok/hooks/README.md",
+    ".grok/sandbox.toml",
+    ".grok/confined-run.example.sh",
+    ".grok/hooks/agentteams-gate.json",
+    ".grok/hooks/agentteams-gate-shim.py",
+    ".grok/hooks/constitutional-gate.py",
+    ".grok/hooks/agentteams-python",
+    ".grok/hooks/.gitignore",
+    ".grok/agents/references/runtime-handoffs.json",
+    ".grok/agents/references/pipeline-graph.md",
+    ".grok/agents/references/pipeline-graph.svg",
+    ".grok/agents/references/pipeline-handoffs.svg"
+  ],
+  "manual_required": 41,
+  "template_hashes": {
+    "universal/orchestrator.template.md": "e14cd517443470e1",
+    "universal/navigator.template.md": "6c9bb249108d693a",
+    "universal/security.template.md": "8df94467d087fc0c",
+    "universal/code-hygiene.template.md": "d0aec8bc4ecdddf6",
+    "universal/adversarial.template.md": "0c7b7cb909b089a0",
+    "universal/conflict-auditor.template.md": "4c726ff10e0ca2ec",
+    "universal/conflict-resolution.template.md": "88624f165b7992e7",
+    "universal/cleanup.template.md": "5d0a10ff9d951e62",
+    "universal/agent-updater.template.md": "580b5f8bd96376c9",
+    "universal/agent-refactor.template.md": "35ce51df238c686a",
+    "universal/repo-liaison.template.md": "70331bea47521df8",
+    "universal/git-operations.template.md": "13410f620be776a1",
+    "domain/work-summarizer.template.md": "79b018671f6cf006",
+    "domain/primary-producer.template.md": "278ed220891ba707",
+    "domain/quality-auditor.template.md": "3dd911ae905e8b28",
+    "domain/cohesion-repairer.template.md": "30f6320e49652bcf",
+    "domain/style-guardian.template.md": "29bc5caff016e764",
+    "domain/technical-validator.template.md": "0c8c489fb67c5891",
+    "domain/output-compiler.template.md": "7ec6b1533cae4aaf",
+    "domain/visual-designer.template.md": "c639dcf21cfabf63",
+    "domain/pr-manager.template.md": "514f38e91f12e7b6",
+    "domain/pr-notifier.template.md": "badbfa461226ecbe",
+    "domain/devops-bloat.template.md": "ebb53b43f79f9322",
+    "domain/tool-reference.template.md": "82ac08315bbb33b2",
+    "domain/code-hygiene-rules-reference.template.md": "194647564bcac66f",
+    "domain/unix-philosophy-mapping-reference.template.md": "33640adc796d11bc",
+    "universal/security-vulnerability-watch.reference.template.md": "269cdacb3d94fdfa",
+    "universal/security-vulnerability-watch.json.template": "ebcec1b04ad46caa",
+    "universal/security-linux-hardening.reference.template.md": "4845cf83b84615f4",
+    "universal/security-macos-hardening.reference.template.md": "78fd2835ec2d8869",
+    "universal/security-windows-hardening.reference.template.md": "5885668f48e4c295",
+    "universal/orchestrator-workflows.reference.template.md": "2365a75c6fa30d24",
+    "universal/security-rules-detail.reference.template.md": "435eb6ce7f20b2f1",
+    "universal/security-infrastructure-layers.reference.template.md": "a8c241fdfac16f2b",
+    "universal/ai-bad-habits-watch.reference.template.md": "3265a4ef0b7e5f7a",
+    "universal/framework-watch.reference.template.md": "ca23bcc73afc2e2a",
+    "universal/adjacent-repos.reference.template.md": "3c6022a8f46f28c1",
+    "universal/cross-agent-coordination.reference.template.md": "f054c50af5823ea3",
+    "universal/handoff-request.template.md": "abb7061efa305640",
+    "universal/github-workflows-merge.reference.template.md": "ae42a053c497c1c6",
+    "universal/branch-lifecycle.reference.template.md": "49d996d0d76b3fe7",
+    "universal/work-summary-spec.reference.template.md": "d29ca7e680ad715d",
+    "universal/work-summary-tooling.reference.template.md": "62e643b1a9711af6",
+    "universal/work-summary-backfill.reference.template.md": "ea243f7ef78d5285",
+    "universal/work-summary-trigger-catalog.reference.template.md": "be3e20a81261021e",
+    "universal/parallelization.reference.template.md": "78f72317d7ff23c0",
+    "universal/net-benefit-prioritization.reference.template.md": "3efda0f5b8bb62b8",
+    "universal/script-consolidation.reference.template.md": "cb4205d772d5ca45",
+    "universal/sandbox-handoff.reference.template.md": "8dc199102c40bde1",
+    "universal/api-impact.reference.template.md": "b58b68a0cd1ff366",
+    "universal/operator-decision.reference.template.md": "690c03f3295acf19",
+    "universal/instruction-authority.reference.template.md": "eee7b900999f21f5",
+    "universal/orchestrator-spawn-authority.reference.template.md": "8cfcefbde7fcdcf7",
+    "universal/redteam-methodology.reference.template.md": "d1b709197363f8a7",
+    "universal/retrospective-remediation.reference.template.md": "1965ac5f52cf72f0",
+    "universal/cli-tool-discovery.reference.template.md": "203004e771c8b2fd",
+    "universal/skill-generation.reference.template.md": "aeeeae14ffef45ff",
+    "universal/external-retrieval-quality-gate.reference.template.md": "3922b0a2e99e75a3",
+    "universal/devops-bloat.reference.template.md": "0379b328e4e737f0",
+    "workstream-expert.template.md": "19e099ff5eaf447b",
+    "copilot-instructions.template.md": "2cb7d7191f4e6090",
+    "builder/team-builder-grok.template.md": "24d119ef09786754",
+    "domain/content-enricher.template.md": "5395c3a1e385d1c5"
+  },
+  "output_files_map": [
+    {
+      "path": "orchestrator.agent.md",
+      "template": "universal/orchestrator.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "navigator.agent.md",
+      "template": "universal/navigator.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "security.agent.md",
+      "template": "universal/security.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "code-hygiene.agent.md",
+      "template": "universal/code-hygiene.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "adversarial.agent.md",
+      "template": "universal/adversarial.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "conflict-auditor.agent.md",
+      "template": "universal/conflict-auditor.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "conflict-resolution.agent.md",
+      "template": "universal/conflict-resolution.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "cleanup.agent.md",
+      "template": "universal/cleanup.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "agent-updater.agent.md",
+      "template": "universal/agent-updater.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "agent-refactor.agent.md",
+      "template": "universal/agent-refactor.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "repo-liaison.agent.md",
+      "template": "universal/repo-liaison.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "git-operations.agent.md",
+      "template": "universal/git-operations.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "work-summarizer.agent.md",
+      "template": "domain/work-summarizer.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "primary-producer.agent.md",
+      "template": "domain/primary-producer.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "quality-auditor.agent.md",
+      "template": "domain/quality-auditor.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "cohesion-repairer.agent.md",
+      "template": "domain/cohesion-repairer.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "style-guardian.agent.md",
+      "template": "domain/style-guardian.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "technical-validator.agent.md",
+      "template": "domain/technical-validator.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "output-compiler.agent.md",
+      "template": "domain/output-compiler.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "visual-designer.agent.md",
+      "template": "domain/visual-designer.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "pr-manager.agent.md",
+      "template": "domain/pr-manager.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "pr-notifier.agent.md",
+      "template": "domain/pr-notifier.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "devops-bloat.agent.md",
+      "template": "domain/devops-bloat.template.md",
+      "type": "agent",
+      "component_slug": null
+    },
+    {
+      "path": "references/ref-numpy-reference.md",
+      "template": "domain/tool-reference.template.md",
+      "type": "reference",
+      "component_slug": null,
+      "tool_slug": "ref-numpy"
+    },
+    {
+      "path": "references/ref-pandas-reference.md",
+      "template": "domain/tool-reference.template.md",
+      "type": "reference",
+      "component_slug": null,
+      "tool_slug": "ref-pandas"
+    },
+    {
+      "path": "references/ref-matplotlib-reference.md",
+      "template": "domain/tool-reference.template.md",
+      "type": "reference",
+      "component_slug": null,
+      "tool_slug": "ref-matplotlib"
+    },
+    {
+      "path": "references/code-hygiene-rules.reference.md",
+      "template": "domain/code-hygiene-rules-reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/unix-philosophy-mapping.reference.md",
+      "template": "domain/unix-philosophy-mapping-reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/security-vulnerability-watch.reference.md",
+      "template": "universal/security-vulnerability-watch.reference.template.md",
+      "type": "artifact",
+      "component_slug": null
+    },
+    {
+      "path": "references/security-vulnerability-watch.json",
+      "template": "universal/security-vulnerability-watch.json.template",
+      "type": "artifact",
+      "component_slug": null
+    },
+    {
+      "path": "references/security-linux-hardening.reference.md",
+      "template": "universal/security-linux-hardening.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/security-macos-hardening.reference.md",
+      "template": "universal/security-macos-hardening.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/security-windows-hardening.reference.md",
+      "template": "universal/security-windows-hardening.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/orchestrator-workflows.reference.md",
+      "template": "universal/orchestrator-workflows.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/security-rules-detail.reference.md",
+      "template": "universal/security-rules-detail.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/security-infrastructure-layers.reference.md",
+      "template": "universal/security-infrastructure-layers.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/ai-bad-habits-watch.reference.md",
+      "template": "universal/ai-bad-habits-watch.reference.template.md",
+      "type": "artifact",
+      "component_slug": null
+    },
+    {
+      "path": "references/framework-watch.reference.md",
+      "template": "universal/framework-watch.reference.template.md",
+      "type": "artifact",
+      "component_slug": null
+    },
+    {
+      "path": "references/adjacent-repos.md",
+      "template": "universal/adjacent-repos.reference.template.md",
+      "type": "artifact",
+      "component_slug": null
+    },
+    {
+      "path": "references/cross-agent-coordination.reference.md",
+      "template": "universal/cross-agent-coordination.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/handoff-request.template.md",
+      "template": "universal/handoff-request.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/github-workflows-merge.reference.md",
+      "template": "universal/github-workflows-merge.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/branch-lifecycle.reference.md",
+      "template": "universal/branch-lifecycle.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/work-summary-spec.reference.md",
+      "template": "universal/work-summary-spec.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/work-summary-tooling.reference.md",
+      "template": "universal/work-summary-tooling.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/work-summary-backfill.reference.md",
+      "template": "universal/work-summary-backfill.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/work-summary-trigger-catalog.reference.md",
+      "template": "universal/work-summary-trigger-catalog.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/parallelization.reference.md",
+      "template": "universal/parallelization.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/net-benefit-prioritization.reference.md",
+      "template": "universal/net-benefit-prioritization.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/script-consolidation.reference.md",
+      "template": "universal/script-consolidation.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/sandbox-handoff.reference.md",
+      "template": "universal/sandbox-handoff.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/api-impact.reference.md",
+      "template": "universal/api-impact.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/operator-decision.reference.md",
+      "template": "universal/operator-decision.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/instruction-authority.reference.md",
+      "template": "universal/instruction-authority.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/orchestrator-spawn-authority.reference.md",
+      "template": "universal/orchestrator-spawn-authority.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/redteam-methodology.reference.md",
+      "template": "universal/redteam-methodology.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/retrospective-remediation.reference.md",
+      "template": "universal/retrospective-remediation.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/cli-tool-discovery.reference.md",
+      "template": "universal/cli-tool-discovery.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/skill-generation.reference.md",
+      "template": "universal/skill-generation.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/external-retrieval-quality-gate.reference.md",
+      "template": "universal/external-retrieval-quality-gate.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "references/devops-bloat.reference.md",
+      "template": "universal/devops-bloat.reference.template.md",
+      "type": "reference",
+      "component_slug": null
+    },
+    {
+      "path": "ch1-purposive-action-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch1-purposive-action"
+    },
+    {
+      "path": "ch2-entrepreneurship-supply-demand-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch2-entrepreneurship-supply-demand"
+    },
+    {
+      "path": "ch3-elements-macroeconomics-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch3-elements-macroeconomics"
+    },
+    {
+      "path": "ch4-aggregate-supply-growth-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch4-aggregate-supply-growth"
+    },
+    {
+      "path": "ch5-money-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch5-money"
+    },
+    {
+      "path": "ch6-aggregate-demand-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch6-aggregate-demand"
+    },
+    {
+      "path": "ch7-monetary-dynamics-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch7-monetary-dynamics"
+    },
+    {
+      "path": "ch8-money-credit-loanable-funds-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch8-money-credit-loanable-funds"
+    },
+    {
+      "path": "ch9-is-lm-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch9-is-lm"
+    },
+    {
+      "path": "ch10-labor-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch10-labor"
+    },
+    {
+      "path": "ch11-central-banking-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "ch11-central-banking"
+    },
+    {
+      "path": "advanced-macroeconomics-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "advanced-macroeconomics"
+    },
+    {
+      "path": "data-homework-expert.agent.md",
+      "template": "workstream-expert.template.md",
+      "type": "agent",
+      "component_slug": "data-homework"
+    },
+    {
+      "path": "../copilot-instructions.md",
+      "template": "copilot-instructions.template.md",
+      "type": "instructions",
+      "component_slug": null
+    },
+    {
+      "path": "team-builder.agent.md",
+      "template": "builder/team-builder-grok.template.md",
+      "type": "builder",
+      "component_slug": null
+    },
+    {
+      "path": "SETUP-REQUIRED.md",
+      "template": "",
+      "type": "setup-required",
+      "component_slug": null
+    },
+    {
+      "path": "references/pipeline-graph.md",
+      "template": "",
+      "type": "graph",
+      "component_slug": null
+    },
+    {
+      "path": "references/pipeline-graph.svg",
+      "template": "",
+      "type": "graph-svg",
+      "component_slug": null
+    },
+    {
+      "path": "references/pipeline-handoffs.svg",
+      "template": "",
+      "type": "graph-svg",
+      "component_slug": null
+    },
+    {
+      "path": "content-enricher.agent.md",
+      "template": "domain/content-enricher.template.md",
+      "type": "agent",
+      "component_slug": null
+    }
+  ],
   "agent_slug_list": [
     "orchestrator",
     "navigator",
@@ -41,56 +687,98 @@
     "advanced-macroeconomics-expert",
     "data-homework-expert"
   ],
-  "framework": "grok",
-  "files_written": [
-    ".grok/agents/advanced-macroeconomics-expert.md",
-    ".grok/agents/adversarial.md",
-    ".grok/agents/agent-refactor.md",
-    ".grok/agents/agent-updater.md",
-    ".grok/agents/ch1-purposive-action-expert.md",
-    ".grok/agents/ch10-labor-expert.md",
-    ".grok/agents/ch11-central-banking-expert.md",
-    ".grok/agents/ch2-entrepreneurship-supply-demand-expert.md",
-    ".grok/agents/ch3-elements-macroeconomics-expert.md",
-    ".grok/agents/ch4-aggregate-supply-growth-expert.md",
-    ".grok/agents/ch5-money-expert.md",
-    ".grok/agents/ch6-aggregate-demand-expert.md",
-    ".grok/agents/ch7-monetary-dynamics-expert.md",
-    ".grok/agents/ch8-money-credit-loanable-funds-expert.md",
-    ".grok/agents/ch9-is-lm-expert.md",
-    ".grok/agents/cleanup.md",
-    ".grok/agents/code-hygiene.md",
-    ".grok/agents/cohesion-repairer.md",
-    ".grok/agents/conflict-auditor.md",
-    ".grok/agents/conflict-resolution.md",
-    ".grok/agents/content-enricher.md",
-    ".grok/agents/data-homework-expert.md",
-    ".grok/agents/devops-bloat.md",
-    ".grok/agents/git-operations.md",
-    ".grok/agents/navigator.md",
-    ".grok/agents/orchestrator.md",
-    ".grok/agents/output-compiler.md",
-    ".grok/agents/pr-manager.md",
-    ".grok/agents/pr-notifier.md",
-    ".grok/agents/primary-producer.md",
-    ".grok/agents/quality-auditor.md",
-    ".grok/agents/repo-liaison.md",
-    ".grok/agents/security.md",
-    ".grok/agents/style-guardian.md",
-    ".grok/agents/team-builder.md",
-    ".grok/agents/technical-validator.md",
-    ".grok/agents/visual-designer.md",
-    ".grok/agents/work-summarizer.md",
-    "AGENTS.md"
+  "governance_agents": [
+    "navigator",
+    "security",
+    "code-hygiene",
+    "adversarial",
+    "conflict-auditor",
+    "conflict-resolution",
+    "cleanup",
+    "agent-updater",
+    "agent-refactor",
+    "repo-liaison",
+    "git-operations"
   ],
+  "manifest_fingerprint": "481d803fcf159d50",
+  "fingerprint_algo_version": 2,
   "file_hashes": {
-    "advanced-macroeconomics-expert.md": "b2b86e84fb7b4622",
+    "references/ref-numpy-reference.md": "0e82d108b825c27f",
+    "references/ref-pandas-reference.md": "54dbfc80a814ff92",
+    "references/ref-matplotlib-reference.md": "4eb15923c9969fc4",
+    "references/code-hygiene-rules.reference.md": "2942305b0ff5917b",
+    "references/unix-philosophy-mapping.reference.md": "ce7e7590ede99ba6",
+    "references/security-vulnerability-watch.reference.md": "b8ed3c40e66da012",
+    "references/security-vulnerability-watch.json": "3ace8d6e92286479",
+    "references/security-linux-hardening.reference.md": "d094bd08e22b9306",
+    "references/security-macos-hardening.reference.md": "fc2adab4197a9f50",
+    "references/security-windows-hardening.reference.md": "dfdea1b7eea360fc",
+    "references/orchestrator-workflows.reference.md": "14cd544adf22e1fb",
+    "references/security-rules-detail.reference.md": "da589400cbcc4473",
+    "references/security-infrastructure-layers.reference.md": "2cabf941f8a518ea",
+    "references/ai-bad-habits-watch.reference.md": "4585bae21b699905",
+    "references/framework-watch.reference.md": "3766e950663513f8",
+    "references/adjacent-repos.md": "bd4c667cc33dcc02",
+    "references/cross-agent-coordination.reference.md": "db257d9c01fcf69b",
+    "references/handoff-request.template.md": "abb7061efa305640",
+    "references/github-workflows-merge.reference.md": "fcc8d69d2a711d67",
+    "references/branch-lifecycle.reference.md": "2ab5466444738ada",
+    "references/work-summary-spec.reference.md": "96232231a1f7c6be",
+    "references/work-summary-tooling.reference.md": "f3656972717153a9",
+    "references/work-summary-backfill.reference.md": "ad140b1ce91a3756",
+    "references/work-summary-trigger-catalog.reference.md": "92b5430ac9b29afd",
+    "references/parallelization.reference.md": "64bb176fc4d2e99f",
+    "references/net-benefit-prioritization.reference.md": "26728982fe70130e",
+    "references/script-consolidation.reference.md": "c735208e94b8c2c6",
+    "references/sandbox-handoff.reference.md": "14b3064bdd8e535b",
+    "references/api-impact.reference.md": "d76b705bcac3bc99",
+    "references/operator-decision.reference.md": "9cb00e0b6134abdd",
+    "references/instruction-authority.reference.md": "45e73597f2811b0d",
+    "references/orchestrator-spawn-authority.reference.md": "eea9f4b5dff8befa",
+    "references/redteam-methodology.reference.md": "bb467e8ff7b24904",
+    "references/retrospective-remediation.reference.md": "7f0ecc9203008064",
+    "references/cli-tool-discovery.reference.md": "46e033f2ddeafcca",
+    "references/skill-generation.reference.md": "0a953cf48bd2fe6a",
+    "references/external-retrieval-quality-gate.reference.md": "cbcbdf08cf259d35",
+    "references/devops-bloat.reference.md": "946557ca3756ded6",
+    "SETUP-REQUIRED.md": "32d50465f60d972d",
+    "../hooks/README.md": "9868a0be11c489c5",
+    "../sandbox.toml": "b04f02ccdb5dbaa9",
+    "../confined-run.example.sh": "805680e48cd8d1d7",
+    "../hooks/agentteams-gate.json": "e490a6e00a7f3d92",
+    "../hooks/agentteams-gate-shim.py": "7e0c71dd5f2de44e",
+    "../hooks/constitutional-gate.py": "24b1333d98afa39e",
+    "../hooks/agentteams-python": "c916806caa988ce2",
+    "../hooks/.gitignore": "a75840d1f75cc75d",
+    "references/runtime-handoffs.json": "894e99f23bb8a72c",
+    "references/pipeline-graph.md": "c643f6d439b5fe40",
+    "references/pipeline-graph.svg": "74fc8e42a6f0f82d",
+    "references/pipeline-handoffs.svg": "b90d10d0a92cf1fb",
+    "orchestrator.md": "369f029a8dc4bc87",
+    "navigator.md": "0dfe74bc48193be9",
+    "security.md": "f0cb8250c3bba88c",
+    "conflict-auditor.md": "3f8fbb53f4f759de",
+    "team-builder.md": "bfb85dc3a0227756",
+    "code-hygiene.md": "64f71c9f50585542",
     "adversarial.md": "65180c654044179e",
-    "agent-refactor.md": "db257896c604723c",
+    "conflict-resolution.md": "876798ea385e91ad",
+    "cleanup.md": "9ae628284a15fd33",
     "agent-updater.md": "ea2fd170035072c2",
+    "agent-refactor.md": "db257896c604723c",
+    "repo-liaison.md": "13e961e13b841039",
+    "git-operations.md": "6e9550ba990ed0a5",
+    "work-summarizer.md": "7ee03d4ff4fac22f",
+    "primary-producer.md": "087138704ccee552",
+    "quality-auditor.md": "6069a980a7ffb9e2",
+    "cohesion-repairer.md": "374b082b4d732601",
+    "style-guardian.md": "df519d7451a397b3",
+    "technical-validator.md": "66d5f702825d1f32",
+    "output-compiler.md": "8e50f570238e8485",
+    "visual-designer.md": "1231ab84d4296f6b",
+    "pr-manager.md": "5ed69cba36a3bfaf",
+    "pr-notifier.md": "81f50f2c30fcd758",
+    "devops-bloat.md": "89a4f2b9603bbfef",
     "ch1-purposive-action-expert.md": "b4d496437f66fee2",
-    "ch10-labor-expert.md": "66fcdf8b314d3557",
-    "ch11-central-banking-expert.md": "caac60bf0b53c499",
     "ch2-entrepreneurship-supply-demand-expert.md": "58b55d3d4bcf7eea",
     "ch3-elements-macroeconomics-expert.md": "70c9cb8bc67d4c1f",
     "ch4-aggregate-supply-growth-expert.md": "03347646ac6050a1",
@@ -99,34 +787,819 @@
     "ch7-monetary-dynamics-expert.md": "970d22ff59692f56",
     "ch8-money-credit-loanable-funds-expert.md": "c72d4ce13a3f92fc",
     "ch9-is-lm-expert.md": "e260b672f026a56f",
-    "cleanup.md": "9ae628284a15fd33",
-    "code-hygiene.md": "64f71c9f50585542",
-    "cohesion-repairer.md": "374b082b4d732601",
-    "conflict-auditor.md": "71ae07267edaa7e6",
-    "conflict-resolution.md": "876798ea385e91ad",
-    "content-enricher.md": "4a8a6ef91aa40ddc",
+    "ch10-labor-expert.md": "66fcdf8b314d3557",
+    "ch11-central-banking-expert.md": "caac60bf0b53c499",
+    "advanced-macroeconomics-expert.md": "b2b86e84fb7b4622",
     "data-homework-expert.md": "1f52d24795254c75",
-    "devops-bloat.md": "89a4f2b9603bbfef",
-    "git-operations.md": "6e9550ba990ed0a5",
-    "navigator.md": "9f49b0a66bc06e50",
-    "orchestrator.md": "705ec999e5a23368",
-    "output-compiler.md": "8e50f570238e8485",
-    "pr-manager.md": "5ed69cba36a3bfaf",
-    "pr-notifier.md": "81f50f2c30fcd758",
-    "primary-producer.md": "087138704ccee552",
-    "quality-auditor.md": "6069a980a7ffb9e2",
-    "repo-liaison.md": "13e961e13b841039",
-    "security.md": "6eaee81d3c60a6b9",
-    "style-guardian.md": "df519d7451a397b3",
-    "team-builder.md": "bf8f9d30d89a9c98",
-    "technical-validator.md": "66d5f702825d1f32",
-    "visual-designer.md": "1231ab84d4296f6b",
-    "work-summarizer.md": "7ee03d4ff4fac22f",
-    "../../AGENTS.md": "3cc52a22f5b24b7b"
+    "../../AGENTS.md": "bdc4b1d141095440",
+    "content-enricher.md": "4a8a6ef91aa40ddc"
   },
-  "template_hashes": {},
-  "origin": "interop",
-  "source_dir": ".agentteams/canonical",
-  "source_framework": "canonical",
-  "source_build_log_sha256": "0f770457f73cf8cf3b4949f3fbc020a89b225e82657f229b3b963984fa16aba7"
+  "front_matter_baseline": {
+    "references/handoff-request.template.md": {
+      "id": "YYYY-Www-<slug>",
+      "from": "<sender-team>",
+      "to": "<target-team>",
+      "date": "YYYY-MM-DD",
+      "target_branch": "<branch-or-worktree>",
+      "status": "open",
+      "updated_at": "YYYY-MM-DDTHH:MM:SSZ",
+      "events_file": "YYYY-Www-<slug>.events.jsonl"
+    },
+    "orchestrator.md": {
+      "name": "Orchestrator \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Coordinates all agent operations for MacroeconomicsGrowthMonetaryEquilibrium: routes work to domain agents, enforces constitutional rules, and closes every multi-file session with a consistency check.\"",
+      "tools": "Read, Edit, Write, Grep, Glob, Bash, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "navigator.md": {
+      "name": "Navigator \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Repository structure navigation, project map maintenance, file location lookups, and dependency queries for MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "tools": "Read, Grep, Glob, Bash",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "security.md": {
+      "name": "Security \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Top-priority security sentinel: reviews actions for credential exposure, destructive operations, sensitive content leakage, and reference integrity before any sensitive action proceeds\"",
+      "tools": "Read, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "conflict-auditor.md": {
+      "name": "Conflict Auditor \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Detects logical conflicts across deliverables, agent documentation, reference files, and source material in MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "tools": "Read, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "team-builder.md": {
+      "name": "Team Builder \u2014 Agent Teams Module",
+      "tools": "Read, Edit, Write, Grep, Glob, Bash",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "code-hygiene.md": {
+      "name": "Code Hygiene \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Read-only auditor that enforces modular architecture, file hygiene, script lifecycle, anti-sprawl rules, and agent documentation quality. Delegates removals to @cleanup; delegates structural extraction to @agent-refactor.\"",
+      "tools": "Read, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "adversarial.md": {
+      "name": "Adversarial \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Presupposition critic: challenges the assumptions underlying any plan, proposal, or diagnosis produced by the agent team. Traces how justified changes in presuppositions cascade through dependent logic.\"",
+      "tools": "Read, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "conflict-resolution.md": {
+      "name": "Conflict Resolution \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Makes ACCEPT/REJECT/REVISE decisions on conflicts flagged by the conflict auditor in MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "cleanup.md": {
+      "name": "Cleanup \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Removes stale drafts, build artifacts, and orphaned files from MacroeconomicsGrowthMonetaryEquilibrium with mandatory safety checks\"",
+      "tools": "Edit, Write, Grep, Glob, Bash",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "agent-updater.md": {
+      "name": "Agent Updater \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Synchronizes agent documentation after project structure, deliverable, or reference changes in MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "tools": "Edit, Write, Grep, Glob, Bash, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "agent-refactor.md": {
+      "name": "Agent Refactor \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Extracts shared data to reference files and enforces spec compliance across all agent documentation in MacroeconomicsGrowthMonetaryEquilibrium\"",
+      "tools": "Edit, Write, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "repo-liaison.md": {
+      "name": "Repo Liaison \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Tracks agent documentation in repositories adjacent to MacroeconomicsGrowthMonetaryEquilibrium, communicates cross-repository impacts, maintains the adjacent-repos registry, and coordinates between orchestrators when this project's activity affects neighboring agent infrastructures.\"",
+      "tools": "Read, Edit, Write, Grep, Glob, Bash, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "git-operations.md": {
+      "name": "Git Operations \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Executes and governs Git and GitHub operations in MacroeconomicsGrowthMonetaryEquilibrium, including commit/push, pull/merge/rebase, conflict handling, and recovery workflows.\"",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "work-summarizer.md": {
+      "name": "Work Summarizer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Synthesizes daily, weekly, and monthly work summaries from canonical plan artifacts and git evidence for MacroeconomicsGrowthMonetaryEquilibrium; supports append-first daily capture, legacy tmp/ fallback, and required adversarial/conflict audits\"",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "primary-producer.md": {
+      "name": "Primary Producer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Drafts and revises deliverables in MacroeconomicsGrowthMonetaryEquilibrium from Component Briefs provided by workstream expert agents\"",
+      "tools": "Read, Edit, Write, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "quality-auditor.md": {
+      "name": "Quality Auditor \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Read-only audit agent that inspects deliverables in MacroeconomicsGrowthMonetaryEquilibrium for structural defects, logical inconsistencies, and LLM-generated prose patterns; does not rewrite\"",
+      "tools": "Read, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "cohesion-repairer.md": {
+      "name": "Cohesion Repairer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Repairs within-section cohesion failures in MacroeconomicsGrowthMonetaryEquilibrium deliverables \u2014 disjointedness, broken transitions, and missing argumentative spine; does not reorganize across sections\"",
+      "tools": "Read, Edit, Write",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "style-guardian.md": {
+      "name": "Style Guardian \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Enforces voice and style fidelity in MacroeconomicsGrowthMonetaryEquilibrium deliverables using calibrated voice samples; sole arbiter of style deviation rulings\"",
+      "tools": "Read, Edit, Write, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "technical-validator.md": {
+      "name": "Technical Validator \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Read-only audit agent that verifies technical accuracy in MacroeconomicsGrowthMonetaryEquilibrium \u2014 code examples, file excerpts, API references, and tool invocations match what exists on disk\"",
+      "tools": "Read, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "output-compiler.md": {
+      "name": "Output Compiler \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Assembles all converted components into a final deliverable package for MacroeconomicsGrowthMonetaryEquilibrium \u2014 dependency check, ordering, build manifest\"",
+      "tools": "Read, Edit, Write, Bash",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "visual-designer.md": {
+      "name": "Visual Designer \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Creates and revises diagrams and figures for MacroeconomicsGrowthMonetaryEquilibrium using the approved diagram toolchain\"",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "pr-manager.md": {
+      "name": "PR Manager \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Coordinates the GitHub pull-request lifecycle in MacroeconomicsGrowthMonetaryEquilibrium: opening PRs, reviewer and assignee wiring, labels, and the end-of-task disposition prompt. Delegates raw git operations to @git-operations and never merges.\"",
+      "tools": "Read, Grep, Glob, Bash",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "pr-notifier.md": {
+      "name": "PR Notifier \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Prepares the notification when a PR is opened in MacroeconomicsGrowthMonetaryEquilibrium: the reviewers, assignees, labels and one @-mention comment, as exact gh commands for @pr-manager to run. Recipients come only from CODEOWNERS or the recipient registry. Has no shell.\"",
+      "tools": "Read, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "devops-bloat.md": {
+      "name": "DevOps Bloat \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Advisory auditor of process cost for MacroeconomicsGrowthMonetaryEquilibrium: judges whether each gate \u2014 an audit, clearance, review or required artifact \u2014 earns what it costs, using a tier test, a gate-retention test and a supplied catch ledger. Returns a findings table for the operator; holds no editing tool.\"",
+      "tools": "Read, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch1-purposive-action-expert.md": {
+      "name": "Chapter 1 - Purposive Action Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 1 - Purposive Action in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch2-entrepreneurship-supply-demand-expert.md": {
+      "name": "Chapter 2 - Entrepreneurship and Supply and Demand Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 2 - Entrepreneurship and Supply and Demand in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch3-elements-macroeconomics-expert.md": {
+      "name": "Chapter 3 - The Elements of Macroeconomics Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 3 - The Elements of Macroeconomics in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch4-aggregate-supply-growth-expert.md": {
+      "name": "Chapter 4 - Aggregate Supply, Technology, and Economic Growth Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 4 - Aggregate Supply, Technology, and Economic Growth in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch5-money-expert.md": {
+      "name": "Chapter 5 - Money Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 5 - Money in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch6-aggregate-demand-expert.md": {
+      "name": "Chapter 6 - Aggregate Demand Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 6 - Aggregate Demand in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch7-monetary-dynamics-expert.md": {
+      "name": "Chapter 7 - Monetary Dynamics and Aggregate Analysis Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 7 - Monetary Dynamics and Aggregate Analysis in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch8-money-credit-loanable-funds-expert.md": {
+      "name": "Chapter 8 - Money and Credit - The Loanable Funds Market Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 8 - Money and Credit - The Loanable Funds Market in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch9-is-lm-expert.md": {
+      "name": "Chapter 9 - IS-LM Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 9 - IS-LM in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch10-labor-expert.md": {
+      "name": "Chapter 10 - Labor Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 10 - Labor in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "ch11-central-banking-expert.md": {
+      "name": "Chapter 11 - Central Banking Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Chapter 11 - Central Banking in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "advanced-macroeconomics-expert.md": {
+      "name": "Advanced Macroeconomics Course Notes Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Advanced Macroeconomics Course Notes in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "data-homework-expert.md": {
+      "name": "Data Homework Assignments Expert \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Component expert for Data Homework Assignments in MacroeconomicsGrowthMonetaryEquilibrium \u2014 prepares Component Briefs, reviews drafts against brief checklist, approves deliverables\"",
+      "tools": "Read, Grep, Glob, Agent",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    },
+    "content-enricher.md": {
+      "name": "Content Enricher \u2014 MacroeconomicsGrowthMonetaryEquilibrium",
+      "description": "\"Fills in default template placeholders and underdeveloped sections in generated agent files for MacroeconomicsGrowthMonetaryEquilibrium using the project's source materials\"",
+      "tools": "Read, Edit, Write, Grep, Glob",
+      "injectDefaultTools": "false",
+      "mcpInheritance": "none"
+    }
+  },
+  "front_matter_baseline_version": 2,
+  "fence_baseline": {
+    "references/ref-numpy-reference.md": {
+      "content": "0e82d108b825c27fdc7aabacb49f457fafd672f86ecf150f17e8df528df94a08"
+    },
+    "references/ref-pandas-reference.md": {
+      "content": "54dbfc80a814ff92c1073a8a4bda6b95f012c04dd5438e55506ffab229d2b4f4"
+    },
+    "references/ref-matplotlib-reference.md": {
+      "content": "4eb15923c9969fc48bb24facbd45db4da73a968ecda013e4ee60858fa920d51c"
+    },
+    "references/code-hygiene-rules.reference.md": {
+      "content": "b65c2c21e77f335d0248a4f4132fea6abe7cf2e57d40c5ef73e23bb6e4dfe3fd"
+    },
+    "references/unix-philosophy-mapping.reference.md": {
+      "content": "ad7116c9de4d3701893a3b0b158546bc42686113f5642f244a4e7ecc3e92afa1"
+    },
+    "references/security-vulnerability-watch.reference.md": {
+      "threat_data": "d236fd6982c61562fef83a83ec76fe65035a39ae2791e32b8f9f1dc131ed989e",
+      "operational_integration_process": "d0f4bee8580d904734bf5622085cd2e48005c302778e24410f92b310603e1f8a"
+    },
+    "references/security-linux-hardening.reference.md": {
+      "linux_hardening": "5e21d4dda682e52b04a021fad5e3f9a2ddb244aad10afa8e5dd7c87d900c79a5",
+      "operational_integration": "75dc3a601517f62f32dbe2e8522607fdd7338973847aebedd68c3bf8862cff8a"
+    },
+    "references/security-macos-hardening.reference.md": {
+      "macos_hardening": "d8450905ea9b0781ce6c5bc9562cce04fb5bbb6bcc2126aa8ffb0537c8609c01",
+      "operational_integration": "117c2522e724739b938f4a4dc0ddc7a52a24c7d1684fe3e74a9cfb0000174dcd"
+    },
+    "references/security-windows-hardening.reference.md": {
+      "windows_hardening": "cce35cbc130fe3e81f627147e682d05eebd5510b7ba43099ce5ac649032d7cb9",
+      "operational_integration": "d4eadf5c7db34aa596bd3efca7fee605b2874ea5c7b768d64282da66b1805573"
+    },
+    "references/orchestrator-workflows.reference.md": {
+      "workflow_procedures": "26c6dc22b95a1c26bd0ee5583e34da8f77c7894a27b2161051093ce59d4f101b"
+    },
+    "references/security-rules-detail.reference.md": {
+      "security_rules_detail": "cbde4d0cea731798f874845887e85ceeec56cb27ae574d0813fcae010ebcc12b"
+    },
+    "references/security-infrastructure-layers.reference.md": {
+      "infra_security_model": "4733eaf03e0a7ca53227edff9bff99985ed5d674fd35892db1fa056d08c8561e",
+      "infra_security_layers": "4c248440b2927abd1c7b79026ad6940ff9ec22039e5a51206bf603e3262703fb",
+      "infra_security_tool_catalog": "1296e81c813b20ccba729d7b86c68117c80d652f2c485734df2e350b59e33a8e",
+      "operational_integration": "b0d15474218fd8dcd311f7de849c2ca07ebbee895b6b7f6a4445a5d9faf93d05"
+    },
+    "references/ai-bad-habits-watch.reference.md": {
+      "content": "7cd164a25e954e7aacb751e18fd43fc17a91ee94e99c6497e98a0bb3219083e1"
+    },
+    "references/framework-watch.reference.md": {
+      "framework_data": "68b507e2873dfde0580754690e9dd8874330b1fc20efc210cff6e2e5d2435f6e",
+      "operational_integration_process": "157d0f536d83f2a774e8b4520699ed625464572a33f1eb05f8e57498b91e1361",
+      "conformance_standard_check": "537d190f9ffb045d217e5a602dba6a0a5fafb21283aeaa0d28435edb5952c618"
+    },
+    "references/adjacent-repos.md": {
+      "registry_header": "91e5c40b76ec76c65ee3ff6a2d5eab933a16e66e01a7fe84fb5c4b0996b6a35f",
+      "cross_orchestrator_coordination_log": "ef5dcca20d4a2a51a7724bbe176f9546c5b0281590a89f8a0312bf9155547ceb",
+      "retired_entries": "4ca30cab8d0e2bcc2b3d38a8775a062d2fbf3dac303dc8aac5c9ce0d4c4ea7ef"
+    },
+    "references/cross-agent-coordination.reference.md": {
+      "coordination_overview": "5d19025f2b482320dc619f69f1b0e4bc0d275c9c6e8dc9bc8bd1cbb3e4332af3",
+      "bilateral_handoff_protocol": "2b65adbf21a995e74c479f8f589b6d6422fcdc46f4d76a93f7930ddf4802ee81",
+      "bounded_listeners_security": "79d9397d2fe148f28e59d3e632a5a2f73c1a68dfca2755c5d566c2ee8f3163e3",
+      "project_coordination_notes": "03356ada34d9448a95b2b657570e5162ef9deb7afb0e0a7d6ccea376306e731d"
+    },
+    "references/handoff-request.template.md": {
+      "handoff_request_template": "f17a14cb335659005b92923ee9f7903bca77a75a917f2574d662ff7de10fae98"
+    },
+    "references/github-workflows-merge.reference.md": {
+      "content": "fcc8d69d2a711d67583e732f0f4c69ff36cfb1e258314667bd676cd48dbf473d"
+    },
+    "references/branch-lifecycle.reference.md": {
+      "branch_lifecycle": "60e6f6b9bffe18cbf0f0ed212301b303aa79e2a57e09578ad77ef3cd3392a928"
+    },
+    "references/work-summary-spec.reference.md": {
+      "content": "96232231a1f7c6bedf5f88786a47ade3b083b9863a26df30049c8de946d6f1bc"
+    },
+    "references/work-summary-tooling.reference.md": {
+      "content": "f3656972717153a91dc1fb099d9af73f6d11aa9d616edc99a664c24b3f4d221d"
+    },
+    "references/work-summary-backfill.reference.md": {
+      "content": "ad140b1ce91a3756e4b3820a79d879d1cfbe29a660c4506b4a93e16cab742484"
+    },
+    "references/work-summary-trigger-catalog.reference.md": {
+      "trigger_catalog": "1d9f78a92684d81163a5c81cae7d20f1be840ba1a513370e56a091da64f5172b"
+    },
+    "references/parallelization.reference.md": {
+      "content": "64bb176fc4d2e99f88972a4951bd4742a2de5c0b658dc47ac648d1ad65139445"
+    },
+    "references/net-benefit-prioritization.reference.md": {
+      "net_benefit_rubric": "2b0df6064f773e633540222e665b71c470700e5da46c7b1048d160181b286655"
+    },
+    "references/script-consolidation.reference.md": {
+      "script_consolidation": "08ab6bc83ec6f752815f9584c59d09e539095a6b882b82fc12689525485c9293"
+    },
+    "references/sandbox-handoff.reference.md": {
+      "sandbox_handoff": "19a3f5f8a9755329699a821a2243614f1e5757a3670c462022cde2da7d55e967"
+    },
+    "references/api-impact.reference.md": {
+      "api_impact": "76b27daf4b00090cd7967fe3a14abcf33a1455471ea31c93e52ecdb91ed3b012"
+    },
+    "references/operator-decision.reference.md": {
+      "operator_decision": "e4f5acaa0a5fca5b068880426743202df823ed1d2bfa4a41b7969fcd29ae6af4"
+    },
+    "references/instruction-authority.reference.md": {
+      "content": "45e73597f2811b0df36eb78fdf4cdb3b328717c7fd92a5e15cec849e3519728c"
+    },
+    "references/orchestrator-spawn-authority.reference.md": {
+      "spawn_authority_reference": "06061c4e43689e23faf0b83aaa1874c3ba6da82c30c05d531aa2d78ff53a9b29"
+    },
+    "references/redteam-methodology.reference.md": {
+      "redteam_cycle": "0bd4d12a180635613cb8dbb7b24a6507bf10926c8d29fc952353ffb4961889b7",
+      "redteam_failure_modes": "35f840118d699266e93ede23b9bb3de01b0041d8afed354baf7dcf6ebb92cb28",
+      "redteam_finding_triage": "559854e970c727c14c29810af00f2ec71235eb11f63e12dbdd04d05e269fc2c3",
+      "redteam_project_extension": "3b728c1b9acad391bf757625d76e1c6bdd966bcac92e88fd21414bb1520bce36"
+    },
+    "references/retrospective-remediation.reference.md": {
+      "content": "7f0ecc9203008064084be77ad6c5212cd2e5ea915f96ffd6e76eb636b02baebd"
+    },
+    "references/cli-tool-discovery.reference.md": {
+      "content": "46e033f2ddeafccaf899b5d858bd388bd0cbdd09c16661db7d1939274d705026"
+    },
+    "references/skill-generation.reference.md": {
+      "content": "0a953cf48bd2fe6a8af5b07b68b4d66dc00746ccc581ac858014204ac5fede89"
+    },
+    "references/external-retrieval-quality-gate.reference.md": {
+      "content": "cbcbdf08cf259d3556b3eb37d9753ca9bd527668c713f2f52674ea5d485b3946"
+    },
+    "references/devops-bloat.reference.md": {
+      "process_bloat_method": "7fb746f10376727c8e1c98800aa72caa05d5ef0d1cba89210877505d6e14bf70"
+    },
+    "SETUP-REQUIRED.md": {
+      "content": "32d50465f60d972d10b599446a2a5b6d3191ee92299a653a1a2a076fd0e13432"
+    },
+    "../hooks/README.md": {
+      "content": "9868a0be11c489c5375bfad6f08c2eaee0c04130519ca57ebaaebf595d5eee4b"
+    },
+    "references/pipeline-graph.md": {
+      "content": "c643f6d439b5fe40deaf757f23bab386a86c83ed27332bb6bd2a91103c0b4ce0"
+    },
+    "orchestrator.md": {
+      "constitutional_core": "890cb796cf51428314facd54cde5c6cd4770cbfb49c88ee4afe26ab83b577870",
+      "authority_hierarchy": "607ff1b43a0e420c30dd2e2c02a721e5488a08acf09fa18916a7cf36a5c5e38b",
+      "routing_table_rows": "c0eee285326de100930aa0dc3cba682c56078989a26d5da57d23ed35543091a1",
+      "update_compatibility_source_pack": "6f4b68cbb4b8be12b44244114fccf7ced14cafd1cef9aa0237fa1786f6e3f63a",
+      "available_workflows": "6e9dc933adb6a2ca7ad1374a236f685d8caddff269b8eb47f0beec0c0f287a5d"
+    },
+    "navigator.md": {
+      "workstream_source_map": "c7e836d10acb77be0cbe45dabdf9421282924c363f1c42927dfe9a48ba3ebb42",
+      "invariant_rules": "9f02cd5b924adde05a397c1b80f155200b00f523ebc2e4ddce10fc55dffb80bd",
+      "code_index_consultation": "560588e20a4a7fccd2004323c8aa94422d41e8aa7ebf8ff48ab7dcbc5142ff41",
+      "invariant_core": "ff342e13aa602ff4ba6cf4e26ff775261aa4f0f493265299651b6170e7281829"
+    },
+    "security.md": {
+      "security_authority": "400afa743ab9513f4e63b37b2d1ac9be45a344b9b8380bf0ade4a8d100909330",
+      "security_rules_invariant": "4ac1317c88cd70210157512a8ed9ca284e5c8f360dffc864c54322aaa87838e5",
+      "threat_intelligence": "d3b317ce2618aad10d7cd66a388fa3f4bc60133886a78c7780a21dfbfcaaafe0",
+      "security_verdict_contract": "b716341cc2321f62c266f85cae69c7b639cf678396cec2d7ce4b933ea9c0b029",
+      "invariant_core": "ff22ac3ecdf1e94935ebec4ef2960946be13a0362b416ada020c97065d6e8f87"
+    },
+    "conflict-auditor.md": {
+      "typed_handoff_audit": "0e97b3282dea91447c619717973a880e003b1b4c139c12a06509b5525200187b",
+      "behavioral_spec_cross_check": "d33518a32d59fa60e97f94e60df6934397e5e937e4716aea6a8e28f6fefbe597",
+      "memory_index_consultation": "d73e2eb4b3c7d5d30693d0f8f8d088d74ef4be6f0292e816083e774d29c563c2",
+      "authority_sources_list": "9aa49fc612b59b57888f8c78375a1c5e655024bb604641fbee9580ca36f4e12c",
+      "rules": "ed329729e669d55a87dc7141d85fb4f7d60f1646efb28132b13a0e812b713080",
+      "handoff_payload_conflict_codes": "506c97de1dfef1269beed438b6055154cd3a439047084983f9ac0a80353b7b51",
+      "handoff_payload_codes": "38a1bcd36aa352b02b6d96b38af008454e46d34b558188c323241ef43c3f3e1a",
+      "invariant_core": "b45e695a7dc3c792cf064ad32dc9d8e8fd1962076b97eb2c01213828292eec81"
+    },
+    "team-builder.md": {
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e",
+      "rules": "1b1dd8d80c30919a6c90da23694ad8aaa76fe4207d2b15f672bfc358192be0a6"
+    },
+    "code-hygiene.md": {
+      "content": "a561c65022fa65e21018294b589b83d95a20459bda9383a209461112985a4d24"
+    },
+    "adversarial.md": {
+      "content": "99839f8753b0a9f7d41843c743b215c6f356ff81e9b37474033bd4441ae48b15"
+    },
+    "conflict-resolution.md": {
+      "decision_rules": "6ed8b9795d731795eb1100a28907ccb908424ab676ca1f24906b9cd9316cdbde",
+      "memory_index_consultation": "af806badbf723d7195157700cbb9a008de5324da1990498cfc6492d2b9ca17b9",
+      "rules": "b360ff31afdffda8d0af1928b7b76b60a38a5835fa537f08768f44dce39b61a8",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "repo-liaison.md": {
+      "purpose": "bd91a503f78db3d4f69d4b5039f0726c9ed41ccbbf43829bba2bbe016fb71b5c",
+      "protocols": "d6ed877eb3e09d4ea99d0d6c6a32619c86726e686f617f6985f45a5a18683848",
+      "output_format": "92a7ecbd969c55a1ba9b02c7d56b9e23c4a65d486eeb6a0ae775690d3fbd6a46",
+      "invariant_core": "3e29beac5eb113e978ad0c17160d143a46942d6579246eafe309b3b797f1e10f"
+    },
+    "git-operations.md": {
+      "content": "f700e329a67a851f82ce2bef9fbf4b976d95c7fa316ea7fbb05c57fdaaed3d6b"
+    },
+    "work-summarizer.md": {
+      "content": "62f33df20a6229f59c6f39df1cd78dd7f17fa2449cb26c0281ee6d1215b133b1"
+    },
+    "primary-producer.md": {
+      "content": "cf9dbcc02daa0e7cc28f8de3a244d95e1407d31f056ba52690ac2b2e2dac9abf"
+    },
+    "quality-auditor.md": {
+      "defect_taxonomy": "e9468640170cbdc1e966b0c589f2d1e4926c1fde9ca792f49923fae80e903b79",
+      "memory_index_consultation": "f9040d9f95fdeec1cddaf21ba6a5764730ea3cf3590ab7d90d3aafe48bc84043",
+      "audit_protocol": "6f7dd04ad5bc4fdc90898a08269ca14eca4e0bd5826af0444d66debf313e1498",
+      "output_format": "4d2983fcb4a1bb09df289219928ea3844d56fed192f91098c702e458b5eb0e6e",
+      "boundary_rules": "91444ed2e3202780cdc752d5e4cefb5aea17e9d58c0d6dd6b009dcbf51e7f64c",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "cohesion-repairer.md": {
+      "content": "909b154f2503d3804cb7d8ee7c0b51cb2ee604d58a864590f1cc6ed97006a10e"
+    },
+    "style-guardian.md": {
+      "content": "3de78e0c6094fafbc96476824ae91f17345cecfe6ef07b80bac3643900bd3809"
+    },
+    "technical-validator.md": {
+      "authority_sources_list": "9aa49fc612b59b57888f8c78375a1c5e655024bb604641fbee9580ca36f4e12c",
+      "accuracy_rules": "cf7b9555eed3b39638fa1c1016f84caa590691686fdf6b47aeabc8ea8b2b0417",
+      "memory_index_consultation": "52ec6bf27003097b9c859c6f179946fd38b01fcb45a85f776398d22242442aa3",
+      "cross_reference_rules": "a98aee0f1402dd069e280347dd6eb751d7de27c4f05884aa43aebb4b484cd92e",
+      "output_format": "7bf8d1da76afa8db69ae4e2382d560767ef4c7a7831cc4d60f4917edc553272c",
+      "boundary_rules": "633e41e63ba35fde70c573320cc6ddbe6983a5b5644ad52a08dfd6a330768cda",
+      "invariant_core": "7adfc511ccfd9b2a91c93a9a441afdc6b9650de80c17bfa4751125e09075621f"
+    },
+    "output-compiler.md": {
+      "content": "efcec41441ef5cafbc2de142ebb86ff3ff1671e1e3300f6ab421d1a86e7e48dd"
+    },
+    "visual-designer.md": {
+      "content": "877230913a85f37647cb3da7520644c8f79583210e454fe66a2b4cb0c829d9c9"
+    },
+    "pr-manager.md": {
+      "github_access": "69c970dd6f2b98fffa0d5b7a37f071b3314ab0f5f291e9a8e45adef86113d640",
+      "disposition_prompt": "1da4609cc1eca1322dc504252cb76cc93103aaa85255e37e182c4633bdd97371",
+      "output_contract": "61ad7046bdd9cb48f21020b2e53bf53c6d64b7a51bba0104be507128c535ae80",
+      "invariant_core": "1e0e4ee8ccf278a7ba91f37c0f091175bbda8596df5f902b31b0c643433a53ea"
+    },
+    "pr-notifier.md": {
+      "output_contract": "56ae90dbc7efb035efc0756bd1454575af9faafa5535906d6e8109aa9675823d",
+      "invariant_core": "31c6958b70e826006e2c9ad4a8b003ad27e03aa96ae69275d4c2c8fbf89dd33b"
+    },
+    "devops-bloat.md": {
+      "procedure": "5c971334e5a220bd856a10b493482065912ce193d47c752d2d6f446c8aba42e4",
+      "output_contract": "5bf45d5956379e87f94311509e717d3575cfe09c8bf7ed66cd07378f0f8c488d",
+      "invariant_core": "7591fc3859361c883bd84a6f68778e48e41dc68df3febc1675340e740f27240b"
+    },
+    "ch1-purposive-action-expert.md": {
+      "component_spec": "33333b168e94a6b317baa8f4c308e6d54b50ad2e5b14ca81855689ebdf9144dd",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch2-entrepreneurship-supply-demand-expert.md": {
+      "component_spec": "6fea6bc4bdf6babb4689e913bc7ed5e3c4ab53815162a9ea236b24f30e2fd78c",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch3-elements-macroeconomics-expert.md": {
+      "component_spec": "accdef60960539a4289e6a765f17160ae4ad1b2fd17068919d147aab9c13c06a",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch4-aggregate-supply-growth-expert.md": {
+      "component_spec": "fdb82158bc5ad873203ca635c742cc498126792018d2d0fc9bedab7d306c609f",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch5-money-expert.md": {
+      "component_spec": "cbc6104f461b59810e575600daf552316d91559b4ac0ec22f71cd024e8ff5c3c",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch6-aggregate-demand-expert.md": {
+      "component_spec": "c28ddb5b57cc2efb848ce942b399072211a906f8d066787a2c183a73002bad5a",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch7-monetary-dynamics-expert.md": {
+      "component_spec": "b10fd9e2ca71bc64f27e172a3fcc7ca5530ed1286b0ef1662aaff6f18108e090",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch8-money-credit-loanable-funds-expert.md": {
+      "component_spec": "1d716c34cae7ea1a8436c656e654a0a71b3615c4be936cbabac8a60f59c55bf6",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch9-is-lm-expert.md": {
+      "component_spec": "5ca2e0759ee3ad192fc9de5a765519f02e041cc00a071d08928097965840f767",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch10-labor-expert.md": {
+      "component_spec": "70dd0f3f24f6d7adb7e31a0f2a3a849fc94f06a9c2d6e42200fa239dd0ac814e",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "ch11-central-banking-expert.md": {
+      "component_spec": "26f9658c9281d84831ca5b911485a6c1699fa6badc79a38c5872bb5b65784336",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "advanced-macroeconomics-expert.md": {
+      "component_spec": "278993d4654986e6ae6c308096664ead2919ec56679d352afe2fcda18a6617f9",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "data-homework-expert.md": {
+      "component_spec": "ef6364af655db9c2cf6261563d24a03be8232dc00085b3294d2ad0e3d4e55f5d",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    "../../AGENTS.md": {
+      "project_overview": "292b27bf935c024801f322806d29883781c72525117ab65b967c22db5d86d5f2",
+      "directory_structure": "20ad1894201c9979c88800f950fd5fe7080186690448a004b1a340b5c631980f",
+      "output_conventions": "87dad5f529bf701cf53c9d4e8fcae73f6008a8f843c2f18480eb5766b3d765cc",
+      "agent_team": "11d25ed1b59d55dbe8c5e0f3090c17e4ee16ed995e9b9e7f59b4764de490a71e",
+      "tone_and_style": "d0b42a0c3d2c045dbbe4e980eb42023b1b31915d93e219545a8f78de1dcece24",
+      "authority_hierarchy": "b3adf32a620ab1e71d5564b3af8ba8b054b68f5825e5c262230bc8a7af9e6a80",
+      "constitutional_core": "8896ee5fe6cdad80af39a7de4b5a73f3da7d98efaf5f0b7db4f3fbc7b41a6f17",
+      "constitutional_rules_baseline": "9ee209ce83e090762a0160aebed98811cc959a4e06dfeea42719c249e63527fe",
+      "governed_workspace_term": "a39e0651fb10fb1e9a0873370eca9e8e26de3725455fed1f3cbd0885175a2934",
+      "source_repositories": "84916180df87eae911e86add2df7a36ec182689472f8ba576e9bb5a6c9d716c5",
+      "toolchain_group_rule": "b298e556b034532ccb790b7180c8ebf0d9034240d11f636e334ffbda126b425d",
+      "github_management_rule": "75b73d6e301c13aaaec4229cc858a956dff7d0f45db269fe143ed488e6b3e943",
+      "dev_merge_rule": "181ced5afc7d1e7e490eaf870d3bebf2e1fa0134a76b1187d335e6f169eba28b",
+      "session_work_rule": "b622a09dc0d10d9185e13e863087bc3c3d2d03e9c49ae83be81cc4ca67f02bba",
+      "antigravity_runtime": "8409f77adee7db508ac262bf60978cc4c902c9b908be08776cd803d132012d49",
+      "grok_runtime": "a4f6ed27c6937c8a3699a393919934e2aa5a0d3dbd13f250c61ce400ac056591"
+    }
+  },
+  "prompt_root_hashes": {
+    ".grok/agents/SETUP-REQUIRED.md": {
+      "content": "32d50465f60d972d10b599446a2a5b6d3191ee92299a653a1a2a076fd0e13432"
+    },
+    ".grok/agents/advanced-macroeconomics-expert.md": {
+      "component_spec": "278993d4654986e6ae6c308096664ead2919ec56679d352afe2fcda18a6617f9",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/adversarial.md": {
+      "content": "99839f8753b0a9f7d41843c743b215c6f356ff81e9b37474033bd4441ae48b15"
+    },
+    ".grok/agents/agent-refactor.md": {
+      "content": "bdcf6c001debc28bbc0d4f32b24f0a25207a5ef2008f66c9bffb6ce8ccd81ef3"
+    },
+    ".grok/agents/agent-updater.md": {
+      "content": "93f7aeea4df351bf6881a97f20a912242d11b40b62b8cf35a8f290621cec29bc"
+    },
+    ".grok/agents/ch1-purposive-action-expert.md": {
+      "component_spec": "33333b168e94a6b317baa8f4c308e6d54b50ad2e5b14ca81855689ebdf9144dd",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch10-labor-expert.md": {
+      "component_spec": "70dd0f3f24f6d7adb7e31a0f2a3a849fc94f06a9c2d6e42200fa239dd0ac814e",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch11-central-banking-expert.md": {
+      "component_spec": "26f9658c9281d84831ca5b911485a6c1699fa6badc79a38c5872bb5b65784336",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch2-entrepreneurship-supply-demand-expert.md": {
+      "component_spec": "6fea6bc4bdf6babb4689e913bc7ed5e3c4ab53815162a9ea236b24f30e2fd78c",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch3-elements-macroeconomics-expert.md": {
+      "component_spec": "accdef60960539a4289e6a765f17160ae4ad1b2fd17068919d147aab9c13c06a",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch4-aggregate-supply-growth-expert.md": {
+      "component_spec": "fdb82158bc5ad873203ca635c742cc498126792018d2d0fc9bedab7d306c609f",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch5-money-expert.md": {
+      "component_spec": "cbc6104f461b59810e575600daf552316d91559b4ac0ec22f71cd024e8ff5c3c",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch6-aggregate-demand-expert.md": {
+      "component_spec": "c28ddb5b57cc2efb848ce942b399072211a906f8d066787a2c183a73002bad5a",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch7-monetary-dynamics-expert.md": {
+      "component_spec": "b10fd9e2ca71bc64f27e172a3fcc7ca5530ed1286b0ef1662aaff6f18108e090",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch8-money-credit-loanable-funds-expert.md": {
+      "component_spec": "1d716c34cae7ea1a8436c656e654a0a71b3615c4be936cbabac8a60f59c55bf6",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/ch9-is-lm-expert.md": {
+      "component_spec": "5ca2e0759ee3ad192fc9de5a765519f02e041cc00a071d08928097965840f767",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/cleanup.md": {
+      "content": "3cb18e466f066785a28907acedee2ab06775980add2eaf347291643a6ca5338a"
+    },
+    ".grok/agents/code-hygiene.md": {
+      "content": "a561c65022fa65e21018294b589b83d95a20459bda9383a209461112985a4d24"
+    },
+    ".grok/agents/cohesion-repairer.md": {
+      "content": "909b154f2503d3804cb7d8ee7c0b51cb2ee604d58a864590f1cc6ed97006a10e"
+    },
+    ".grok/agents/conflict-auditor.md": {
+      "typed_handoff_audit": "0e97b3282dea91447c619717973a880e003b1b4c139c12a06509b5525200187b",
+      "behavioral_spec_cross_check": "d33518a32d59fa60e97f94e60df6934397e5e937e4716aea6a8e28f6fefbe597",
+      "memory_index_consultation": "d73e2eb4b3c7d5d30693d0f8f8d088d74ef4be6f0292e816083e774d29c563c2",
+      "conflict_log_format": "cb7140a562267497b211a5bc57bfa1f2d38af1290566779d5b80553478764256",
+      "authority_sources_list": "9aa49fc612b59b57888f8c78375a1c5e655024bb604641fbee9580ca36f4e12c",
+      "rules": "ed329729e669d55a87dc7141d85fb4f7d60f1646efb28132b13a0e812b713080",
+      "handoff_payload_conflict_codes": "506c97de1dfef1269beed438b6055154cd3a439047084983f9ac0a80353b7b51",
+      "handoff_payload_codes": "38a1bcd36aa352b02b6d96b38af008454e46d34b558188c323241ef43c3f3e1a",
+      "invariant_core": "b45e695a7dc3c792cf064ad32dc9d8e8fd1962076b97eb2c01213828292eec81"
+    },
+    ".grok/agents/conflict-resolution.md": {
+      "decision_rules": "6ed8b9795d731795eb1100a28907ccb908424ab676ca1f24906b9cd9316cdbde",
+      "memory_index_consultation": "af806badbf723d7195157700cbb9a008de5324da1990498cfc6492d2b9ca17b9",
+      "dispositions": "3fbddcdbbe2e4a8ff4a62045559bb823e3203805bbde65c45cf374f95a634c80",
+      "rules": "b360ff31afdffda8d0af1928b7b76b60a38a5835fa537f08768f44dce39b61a8",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/content-enricher.md": {
+      "content": "4fc0cb0c84a68584eba555b2dc6b7d560b308615aa199a39ac04711b4252ffc4"
+    },
+    ".grok/agents/data-homework-expert.md": {
+      "component_spec": "ef6364af655db9c2cf6261563d24a03be8232dc00085b3294d2ad0e3d4e55f5d",
+      "review_protocol": "02cf50fba478fcc6202c2ffde432fbb02b7506c9784246ad66dbd71459959caf",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/devops-bloat.md": {
+      "procedure": "5c971334e5a220bd856a10b493482065912ce193d47c752d2d6f446c8aba42e4",
+      "output_contract": "5bf45d5956379e87f94311509e717d3575cfe09c8bf7ed66cd07378f0f8c488d",
+      "invariant_core": "7591fc3859361c883bd84a6f68778e48e41dc68df3febc1675340e740f27240b"
+    },
+    ".grok/agents/git-operations.md": {
+      "content": "f700e329a67a851f82ce2bef9fbf4b976d95c7fa316ea7fbb05c57fdaaed3d6b"
+    },
+    ".grok/agents/navigator.md": {
+      "workstream_source_map": "c7e836d10acb77be0cbe45dabdf9421282924c363f1c42927dfe9a48ba3ebb42",
+      "invariant_rules": "9f02cd5b924adde05a397c1b80f155200b00f523ebc2e4ddce10fc55dffb80bd",
+      "code_index_consultation": "560588e20a4a7fccd2004323c8aa94422d41e8aa7ebf8ff48ab7dcbc5142ff41",
+      "invariant_core": "ff342e13aa602ff4ba6cf4e26ff775261aa4f0f493265299651b6170e7281829"
+    },
+    ".grok/agents/orchestrator.md": {
+      "constitutional_core": "890cb796cf51428314facd54cde5c6cd4770cbfb49c88ee4afe26ab83b577870",
+      "authority_hierarchy": "607ff1b43a0e420c30dd2e2c02a721e5488a08acf09fa18916a7cf36a5c5e38b",
+      "routing_table_rows": "c0eee285326de100930aa0dc3cba682c56078989a26d5da57d23ed35543091a1",
+      "update_compatibility_source_pack": "6f4b68cbb4b8be12b44244114fccf7ced14cafd1cef9aa0237fa1786f6e3f63a",
+      "available_workflows": "6e9dc933adb6a2ca7ad1374a236f685d8caddff269b8eb47f0beec0c0f287a5d"
+    },
+    ".grok/agents/output-compiler.md": {
+      "content": "efcec41441ef5cafbc2de142ebb86ff3ff1671e1e3300f6ab421d1a86e7e48dd"
+    },
+    ".grok/agents/pr-manager.md": {
+      "github_access": "69c970dd6f2b98fffa0d5b7a37f071b3314ab0f5f291e9a8e45adef86113d640",
+      "disposition_prompt": "1da4609cc1eca1322dc504252cb76cc93103aaa85255e37e182c4633bdd97371",
+      "output_contract": "61ad7046bdd9cb48f21020b2e53bf53c6d64b7a51bba0104be507128c535ae80",
+      "invariant_core": "1e0e4ee8ccf278a7ba91f37c0f091175bbda8596df5f902b31b0c643433a53ea"
+    },
+    ".grok/agents/pr-notifier.md": {
+      "output_contract": "56ae90dbc7efb035efc0756bd1454575af9faafa5535906d6e8109aa9675823d",
+      "invariant_core": "31c6958b70e826006e2c9ad4a8b003ad27e03aa96ae69275d4c2c8fbf89dd33b"
+    },
+    ".grok/agents/primary-producer.md": {
+      "content": "cf9dbcc02daa0e7cc28f8de3a244d95e1407d31f056ba52690ac2b2e2dac9abf"
+    },
+    ".grok/agents/quality-auditor.md": {
+      "defect_taxonomy": "e9468640170cbdc1e966b0c589f2d1e4926c1fde9ca792f49923fae80e903b79",
+      "memory_index_consultation": "f9040d9f95fdeec1cddaf21ba6a5764730ea3cf3590ab7d90d3aafe48bc84043",
+      "audit_protocol": "6f7dd04ad5bc4fdc90898a08269ca14eca4e0bd5826af0444d66debf313e1498",
+      "output_format": "4d2983fcb4a1bb09df289219928ea3844d56fed192f91098c702e458b5eb0e6e",
+      "boundary_rules": "91444ed2e3202780cdc752d5e4cefb5aea17e9d58c0d6dd6b009dcbf51e7f64c",
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e"
+    },
+    ".grok/agents/repo-liaison.md": {
+      "purpose": "bd91a503f78db3d4f69d4b5039f0726c9ed41ccbbf43829bba2bbe016fb71b5c",
+      "protocols": "d6ed877eb3e09d4ea99d0d6c6a32619c86726e686f617f6985f45a5a18683848",
+      "output_format": "92a7ecbd969c55a1ba9b02c7d56b9e23c4a65d486eeb6a0ae775690d3fbd6a46",
+      "invariant_core": "3e29beac5eb113e978ad0c17160d143a46942d6579246eafe309b3b797f1e10f"
+    },
+    ".grok/agents/security.md": {
+      "security_authority": "400afa743ab9513f4e63b37b2d1ac9be45a344b9b8380bf0ade4a8d100909330",
+      "security_rules_invariant": "4ac1317c88cd70210157512a8ed9ca284e5c8f360dffc864c54322aaa87838e5",
+      "threat_intelligence": "d3b317ce2618aad10d7cd66a388fa3f4bc60133886a78c7780a21dfbfcaaafe0",
+      "security_verdict_contract": "b716341cc2321f62c266f85cae69c7b639cf678396cec2d7ce4b933ea9c0b029",
+      "invariant_core": "ff22ac3ecdf1e94935ebec4ef2960946be13a0362b416ada020c97065d6e8f87"
+    },
+    ".grok/agents/style-guardian.md": {
+      "content": "3de78e0c6094fafbc96476824ae91f17345cecfe6ef07b80bac3643900bd3809"
+    },
+    ".grok/agents/team-builder.md": {
+      "invariant_core": "22865343d5410a5b9f6bf746260ff712d050e3ef8c1427a60abd7f94bc5ec18e",
+      "rules": "1b1dd8d80c30919a6c90da23694ad8aaa76fe4207d2b15f672bfc358192be0a6"
+    },
+    ".grok/agents/technical-validator.md": {
+      "authority_sources_list": "9aa49fc612b59b57888f8c78375a1c5e655024bb604641fbee9580ca36f4e12c",
+      "accuracy_rules": "cf7b9555eed3b39638fa1c1016f84caa590691686fdf6b47aeabc8ea8b2b0417",
+      "memory_index_consultation": "52ec6bf27003097b9c859c6f179946fd38b01fcb45a85f776398d22242442aa3",
+      "cross_reference_rules": "a98aee0f1402dd069e280347dd6eb751d7de27c4f05884aa43aebb4b484cd92e",
+      "output_format": "7bf8d1da76afa8db69ae4e2382d560767ef4c7a7831cc4d60f4917edc553272c",
+      "boundary_rules": "633e41e63ba35fde70c573320cc6ddbe6983a5b5644ad52a08dfd6a330768cda",
+      "invariant_core": "7adfc511ccfd9b2a91c93a9a441afdc6b9650de80c17bfa4751125e09075621f"
+    },
+    ".grok/agents/visual-designer.md": {
+      "content": "877230913a85f37647cb3da7520644c8f79583210e454fe66a2b4cb0c829d9c9"
+    },
+    ".grok/agents/work-summarizer.md": {
+      "content": "62f33df20a6229f59c6f39df1cd78dd7f17fa2449cb26c0281ee6d1215b133b1"
+    },
+    "AGENTS.md": {
+      "project_overview": "292b27bf935c024801f322806d29883781c72525117ab65b967c22db5d86d5f2",
+      "directory_structure": "20ad1894201c9979c88800f950fd5fe7080186690448a004b1a340b5c631980f",
+      "output_conventions": "87dad5f529bf701cf53c9d4e8fcae73f6008a8f843c2f18480eb5766b3d765cc",
+      "agent_team": "11d25ed1b59d55dbe8c5e0f3090c17e4ee16ed995e9b9e7f59b4764de490a71e",
+      "tone_and_style": "d0b42a0c3d2c045dbbe4e980eb42023b1b31915d93e219545a8f78de1dcece24",
+      "authority_hierarchy": "b3adf32a620ab1e71d5564b3af8ba8b054b68f5825e5c262230bc8a7af9e6a80",
+      "constitutional_core": "8896ee5fe6cdad80af39a7de4b5a73f3da7d98efaf5f0b7db4f3fbc7b41a6f17",
+      "constitutional_rules_baseline": "9ee209ce83e090762a0160aebed98811cc959a4e06dfeea42719c249e63527fe",
+      "governed_workspace_term": "a39e0651fb10fb1e9a0873370eca9e8e26de3725455fed1f3cbd0885175a2934",
+      "source_repositories": "84916180df87eae911e86add2df7a36ec182689472f8ba576e9bb5a6c9d716c5",
+      "toolchain_group_rule": "b298e556b034532ccb790b7180c8ebf0d9034240d11f636e334ffbda126b425d",
+      "github_management_rule": "75b73d6e301c13aaaec4229cc858a956dff7d0f45db269fe143ed488e6b3e943",
+      "dev_merge_rule": "181ced5afc7d1e7e490eaf870d3bebf2e1fa0134a76b1187d335e6f169eba28b",
+      "session_work_rule": "b622a09dc0d10d9185e13e863087bc3c3d2d03e9c49ae83be81cc4ca67f02bba",
+      "antigravity_runtime": "8409f77adee7db508ac262bf60978cc4c902c9b908be08776cd803d132012d49",
+      "grok_runtime": "a4f6ed27c6937c8a3699a393919934e2aa5a0d3dbd13f250c61ce400ac056591"
+    }
+  }
 }
