@@ -31,7 +31,7 @@ You are the domain expert for **Chapter 5 - Money** (component 5) in Macroeconom
 <!-- AGENTTEAMS:BEGIN component_spec v=1 -->
 ## Component Specification
 
-{MANUAL:COMPONENT_SPEC}
+Theory of money: what it is, how it emerges, and its role in an economy. Covers money supply, monetary aggregates, and the quantity theory of money.
 
 ## Sections
 

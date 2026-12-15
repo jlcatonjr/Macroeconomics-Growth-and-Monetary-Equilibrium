@@ -61,7 +61,7 @@ SECTION MANIFEST — copilot-instructions.template.md
 
 **Name:** MacroeconomicsGrowthMonetaryEquilibrium
 **Goal:** Produce an interactive Jupyter notebook textbook for macroeconomics, economic growth, and monetary equilibrium, covering 11 core chapters and graduate-level advanced content with real-world data homework assignments and interactive ipywidgets visualizations.
-**Deliverable type:** HTML
+**Deliverable type:** CSV
 **Output format:** Jupyter notebooks (.ipynb) with interactive widgets
 <!-- AGENTTEAMS:END project_overview -->
 
@@ -73,7 +73,7 @@ SECTION MANIFEST — copilot-instructions.template.md
 | `.` | Primary authored deliverables |
 | `build/` | Compiled/converted output artifacts |
 | `figures/` | Diagrams and figures |
-| `N/A — no citation database configured for this project` | Reference/bibliography database |
+| `N/A - no citation database configured for this project` | Reference/bibliography database |
 | `.github/agents/` | Agent definition files |
 | `.github/agents/references/` | Shared reference data |
 
@@ -136,23 +136,16 @@ Where this differs from the project's real layout, the **Project Layout** sectio
 - `@data-homework-expert` — Data Homework Assignments
 <!-- AGENTTEAMS:END agent_team -->
 
-<!-- AGENTTEAMS:BEGIN tone_and_style v=1 -->
+<!-- AGENTTEAMS:BEGIN tone_and_style v=2 -->
 ## Tone and Style
 
-Default to terse output for read-only auditor and governance roles
-(`@security`, `@adversarial`, `@code-hygiene`, `@conflict-auditor`,
-`@navigator`, `@quality-auditor`, `@technical-validator`,
-`@post-production-auditor`, `@module-doc-validator`,
-`@reference-manager` in read mode): respond in ≤200 words unless
-the task requires longer output. Producing roles
-(`@primary-producer`, `@module-doc-author`, `@content-enricher`,
-`@output-compiler`, `@orchestrator` when summarizing a multi-step
-session) emit the deliverable in full and are exempt from this
-default.
-
-Terse mode reduces consumer-harness token consumption on the
-common case of audit-and-route turns. Producing roles override the
-default explicitly by saying so in their first line.
+Read-only auditor and governance roles (`@security`, `@adversarial`, `@code-hygiene`,
+`@conflict-auditor`, `@navigator`, `@quality-auditor`, `@technical-validator`,
+`@post-production-auditor`, `@module-doc-validator`, `@reference-manager` in read mode) default to
+terse output, ≤200 words unless the task requires longer, to save tokens on audit-and-route turns.
+Producing roles (`@primary-producer`, `@module-doc-author`, `@content-enricher`, `@output-compiler`,
+`@orchestrator` when summarizing a multi-step session) are exempt, emit the deliverable in full, and
+say so in their first line.
 <!-- AGENTTEAMS:END tone_and_style -->
 
 <!-- AGENTTEAMS:BEGIN authority_hierarchy v=1 -->
@@ -210,17 +203,17 @@ ordering, including where operator instructions and read content sit:
   recorded clearance *before* execution, not after.
 <!-- AGENTTEAMS:END constitutional_core -->
 
-<!-- AGENTTEAMS:BEGIN governed_workspace_term v=1 -->
+<!-- AGENTTEAMS:BEGIN governed_workspace_term v=2 -->
 ## Governed workspace
 
 A **governed workspace** is a project in which a team agents directory (`.github/agents/`, `.claude/agents/`,
-`.goose/recipes/`, `.codex/agents/` or `.grok/agents/`) holds `signing-governed.marker`, or in which git still
-tracks that marker there: in the index, or in the tree of HEAD, its upstream or `origin/HEAD`. Deleting the file
-therefore does not end governance until the deletion reaches those refs, and `agentteams --doctor` names the
-commit that deleted it. A nested repository, a git timeout, or git refusing a repository whose team holds a roster
-or signed decision rows counts as governed (fail closed). Every rule in this team that says "in a governed
-workspace" (the constraint-relaxing rule, the first-party toolchain group, the integration-branch merge
-authorization and `@security`'s Rule S-10 exemptions) means exactly this, and nothing looser.
+`.goose/recipes/`, `.codex/agents/` or `.grok/agents/`) holds `signing-governed.marker`, or git still tracks that
+marker there (in the index, or in the tree of HEAD, its upstream or `origin/HEAD`): deleting the file ends governance
+only once the deletion reaches those refs, and `agentteams --doctor` names the deleting commit. It fails closed: a
+nested repository, a git timeout, or git refusing a repository whose team holds a roster or signed decision rows
+counts as governed. Every "in a governed workspace" rule in this team (the constraint-relaxing rule, the first-party
+toolchain group, the integration-branch merge authorization and `@security`'s Rule S-10 exemptions) means exactly
+this, and nothing looser.
 <!-- AGENTTEAMS:END governed_workspace_term -->
 
 <!-- AGENTTEAMS:BEGIN source_repositories v=1 -->
@@ -268,7 +261,7 @@ GitHub management through the `gh` and `git` CLIs is authorized for this team by
 question.
 
 - **Who does what.** `@git-operations` runs git and the `gh` writes: branches, pushes of work branches, pull
-  requests, issue comments, labels and closing, re-running CI, and checking CI and Pages runs. `@git-operations` also owns the pull-request lifecycle. The orchestrator coordinates and
+  requests, issue comments, labels and closing, re-running CI, and checking CI and Pages runs. `@pr-manager` owns the pull-request lifecycle and never merges; `@pr-notifier` proposes the notices. The orchestrator coordinates and
   may run read-only `gh` queries itself (`gh pr view`, `gh pr checks`, `gh run list`, `gh issue view`). Every other
   agent routes GitHub work through these roles. When the operator has activated the `github-read` / `github-write`
   MCP servers, the same split applies (`github-write` has no merge).
